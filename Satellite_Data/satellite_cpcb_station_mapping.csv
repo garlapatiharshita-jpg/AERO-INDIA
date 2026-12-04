@@ -1,0 +1,579 @@
+Station_ID,State_satellite,City_satellite,Station_Name_satellite,Latitude_satellite,Longitude_satellite,State_clean_satellite,City_clean_satellite,Station_clean_satellite,Lat_match,Lon_match,State_cpcb,City_cpcb,Station_Name_cpcb,Latitude_cpcb,Longitude_cpcb,State_clean_cpcb,City_clean_cpcb,Station_clean_cpcb,CPCB_Matched
+0,jammu and kashmir,pampore,khrew,34.0198524,74.9995393,jammu and kashmir,pampore,khrew,34.0199,74.9995,jammu and kashmir,pampore,khrew,34.0198524,74.9995393,jammu and kashmir,pampore,khrew,True
+1,jammu and kashmir,srinagar,khunmoh,34.0576434,74.9492558,jammu and kashmir,srinagar,khunmoh,34.0576,74.9493,jammu and kashmir,srinagar,khunmoh,34.0576434,74.9492558,jammu and kashmir,srinagar,khunmoh,True
+2,jammu and kashmir,srinagar,rajbagh,34.065992,74.8279023,jammu and kashmir,srinagar,rajbagh,34.066,74.8279,jammu and kashmir,srinagar,rajbagh,34.065992,74.8279023,jammu and kashmir,srinagar,rajbagh,True
+3,delhi,delhi,alipur,28.7973118,77.138667,delhi,delhi,alipur,28.7973,77.1387,delhi,delhi,alipur,28.7973118,77.138667,delhi,delhi,alipur,True
+4,delhi,delhi,anand vihar,28.6466157,77.3155317,delhi,delhi,anand vihar,28.6466,77.3155,delhi,delhi,anand vihar,28.6466157,77.3155317,delhi,delhi,anand vihar,True
+5,delhi,delhi,ashok vihar,28.6885171,77.1739339,delhi,delhi,ashok vihar,28.6885,77.1739,delhi,delhi,ashok vihar,28.6885171,77.1739339,delhi,delhi,ashok vihar,True
+6,delhi,delhi,aya nagar,28.4764911,77.1329132,delhi,delhi,aya nagar,28.4765,77.1329,delhi,delhi,aya nagar,28.4764911,77.1329132,delhi,delhi,aya nagar,True
+7,delhi,delhi,bawana,28.79966,77.0328847,delhi,delhi,bawana,28.7997,77.0329,delhi,delhi,bawana,28.79966,77.0328847,delhi,delhi,bawana,True
+8,delhi,delhi,burari crossing,28.7285944,77.1993251,delhi,delhi,burari crossing,28.7286,77.1993,delhi,delhi,burari crossing,28.7285944,77.1993251,delhi,delhi,burari crossing,True
+9,delhi,delhi,chandni chowk,28.6559834,77.2321937,delhi,delhi,chandni chowk,28.656,77.2322,delhi,delhi,chandni chowk,28.6559834,77.2321937,delhi,delhi,chandni chowk,True
+10,delhi,delhi,commonwealth sports complex,28.6153736,77.2742584,delhi,delhi,commonwealth sports complex,28.6154,77.2743,delhi,delhi,commonwealth sports complex,28.6153736,77.2742584,delhi,delhi,commonwealth sports complex,True
+11,delhi,delhi,crri mathura road,28.5500925,77.2751557,delhi,delhi,crri mathura road,28.5501,77.2752,delhi,delhi,crri mathura road,28.5500925,77.2751557,delhi,delhi,crri mathura road,True
+12,delhi,delhi,dr. karni singh shooting range,28.5000822,77.2675147,delhi,delhi,dr. karni singh shooting range,28.5001,77.2675,delhi,delhi,dr. karni singh shooting range,28.5000822,77.2675147,delhi,delhi,dr. karni singh shooting range,True
+13,delhi,delhi,dtu,28.7508153,77.1162765,delhi,delhi,dtu,28.7508,77.1163,delhi,delhi,dtu,28.7508153,77.1162765,delhi,delhi,dtu,True
+14,delhi,delhi,dwarka-sector 8,28.5656109,77.0670366,delhi,delhi,dwarka-sector 8,28.5656,77.067,delhi,delhi,dwarka-sector 8,28.5656109,77.0670366,delhi,delhi,dwarka-sector 8,True
+15,delhi,delhi,igi airport (t3),28.5552482,77.0903517,delhi,delhi,igi airport (t3),28.5552,77.0904,delhi,delhi,igi airport (t3),28.5552482,77.0903517,delhi,delhi,igi airport (t3),True
+16,delhi,delhi,ignou maidan garhi,28.5003545,77.1968864,delhi,delhi,ignou maidan garhi,28.5004,77.1969,delhi,delhi,ignou maidan garhi,28.5003545,77.1968864,delhi,delhi,ignou maidan garhi,True
+17,delhi,"dilshad garden, delhi",ihbas,28.6827511,77.3195894,delhi,"dilshad garden, delhi",ihbas,28.6828,77.3196,delhi,"dilshad garden, delhi",ihbas,28.6827511,77.3195894,delhi,"dilshad garden, delhi",ihbas,True
+18,delhi,delhi,iit delhi,28.5449971,77.1891506,delhi,delhi,iit delhi,28.545,77.1892,delhi,delhi,iit delhi,28.5449971,77.1891506,delhi,delhi,iit delhi,True
+19,delhi,delhi,imd lodhi road,28.592603103705,77.237420395842,delhi,delhi,imd lodhi road,28.5926,77.2374,delhi,delhi,imd lodhi road,28.592603103705,77.237420395842,delhi,delhi,imd lodhi road,True
+20,delhi,delhi,ito,28.6281909,77.2410437,delhi,delhi,ito,28.6282,77.241,delhi,delhi,ito,28.6281909,77.2410437,delhi,delhi,ito,True
+21,delhi,delhi,jahangirpuri,28.7259717,77.162658,delhi,delhi,jahangirpuri,28.726,77.1627,delhi,delhi,jahangirpuri,28.7259717,77.162658,delhi,delhi,jahangirpuri,True
+22,delhi,delhi,jawaharlal nehru stadium,28.5833771,77.2335404,delhi,delhi,jawaharlal nehru stadium,28.5834,77.2335,delhi,delhi,jawaharlal nehru stadium,28.5833771,77.2335404,delhi,delhi,jawaharlal nehru stadium,True
+23,delhi,delhi,jnu,28.5505247,77.1787603,delhi,delhi,jnu,28.5505,77.1788,delhi,delhi,jnu,28.5505247,77.1787603,delhi,delhi,jnu,True
+24,delhi,delhi,lodhi road,28.5916376,77.2312423,delhi,delhi,lodhi road,28.5916,77.2312,delhi,delhi,lodhi road,28.5916376,77.2312423,delhi,delhi,lodhi road,True
+25,delhi,delhi,major dhyan chand national stadium,28.6126342,77.2373304,delhi,delhi,major dhyan chand national stadium,28.6126,77.2373,delhi,delhi,major dhyan chand national stadium,28.6126342,77.2373304,delhi,delhi,major dhyan chand national stadium,True
+26,delhi,delhi,mandir marg,28.5950488,77.1417669,delhi,delhi,mandir marg,28.595,77.1418,delhi,delhi,mandir marg,28.5950488,77.1417669,delhi,delhi,mandir marg,True
+27,delhi,delhi,mundka,28.6824341,77.0305741,delhi,delhi,mundka,28.6824,77.0306,delhi,delhi,mundka,28.6824341,77.0305741,delhi,delhi,mundka,True
+28,delhi,delhi,najafgarh,28.6124504,76.9865067,delhi,delhi,najafgarh,28.6125,76.9865,delhi,delhi,najafgarh,28.6124504,76.9865067,delhi,delhi,najafgarh,True
+29,delhi,delhi,narela,28.8464766,77.0856631,delhi,delhi,narela,28.8465,77.0857,delhi,delhi,narela,28.8464766,77.0856631,delhi,delhi,narela,True
+30,delhi,delhi,nehru nagar,28.5685108,77.2513847,delhi,delhi,nehru nagar,28.5685,77.2514,delhi,delhi,nehru nagar,28.5685108,77.2513847,delhi,delhi,nehru nagar,True
+31,delhi,"du, delhi",north campus,28.6947535,77.2042504,delhi,"du, delhi",north campus,28.6948,77.2043,delhi,"du, delhi",north campus,28.6947535,77.2042504,delhi,"du, delhi",north campus,True
+32,delhi,delhi,nsit dwarka,28.606913512855,77.03700221937,delhi,delhi,nsit dwarka,28.6069,77.037,delhi,delhi,nsit dwarka,28.606913512855,77.03700221937,delhi,delhi,nsit dwarka,True
+33,delhi,delhi,nsut jaffarpur,28.65195,77.23149,delhi,delhi,nsut jaffarpur,28.652,77.2315,delhi,delhi,nsut jaffarpur,28.65195,77.23149,delhi,delhi,nsut jaffarpur,True
+34,delhi,delhi,okhla phase-2,28.5374876,77.2779069,delhi,delhi,okhla phase-2,28.5375,77.2779,delhi,delhi,okhla phase-2,28.5374876,77.2779069,delhi,delhi,okhla phase-2,True
+35,delhi,delhi,patparganj,28.6115923,77.2905644,delhi,delhi,patparganj,28.6116,77.2906,delhi,delhi,patparganj,28.6115923,77.2905644,delhi,delhi,patparganj,True
+36,delhi,delhi,punjabi bagh,28.672995,77.1461239,delhi,delhi,punjabi bagh,28.673,77.1461,delhi,delhi,punjabi bagh,28.672995,77.1461239,delhi,delhi,punjabi bagh,True
+37,delhi,delhi,pusa,28.6362997,77.1576444,delhi,delhi,pusa,28.6363,77.1576,delhi,delhi,pusa,28.6362997,77.1576444,delhi,delhi,pusa,True
+38,delhi,delhi,r k puram,28.5503805,77.1855231,delhi,delhi,r k puram,28.5504,77.1855,delhi,delhi,r k puram,28.5503805,77.1855231,delhi,delhi,r k puram,True
+39,delhi,delhi,rohini,28.7063083,77.1087892,delhi,delhi,rohini,28.7063,77.1088,delhi,delhi,rohini,28.7063083,77.1087892,delhi,delhi,rohini,True
+40,delhi,delhi,shadipur,28.6515829,77.1582587,delhi,delhi,shadipur,28.6516,77.1583,delhi,delhi,shadipur,28.6515829,77.1582587,delhi,delhi,shadipur,True
+41,delhi,delhi,sirifort,28.5501575,77.2249099,delhi,delhi,sirifort,28.5502,77.2249,delhi,delhi,sirifort,28.5501575,77.2249099,delhi,delhi,sirifort,True
+42,delhi,delhi,sonia vihar,28.7199257,77.2481823,delhi,delhi,sonia vihar,28.7199,77.2482,delhi,delhi,sonia vihar,28.7199257,77.2481823,delhi,delhi,sonia vihar,True
+43,delhi,delhi,sri aurobindo marg,28.5396291,77.2000301,delhi,delhi,sri aurobindo marg,28.5396,77.2,delhi,delhi,sri aurobindo marg,28.5396291,77.2000301,delhi,delhi,sri aurobindo marg,True
+44,delhi,delhi,talkatora garden,28.6209531,77.1938306,delhi,delhi,talkatora garden,28.621,77.1938,delhi,delhi,talkatora garden,28.6209531,77.1938306,delhi,delhi,talkatora garden,True
+45,delhi,delhi,vivek vihar,28.6691641,77.312267,delhi,delhi,vivek vihar,28.6692,77.3123,delhi,delhi,vivek vihar,28.6691641,77.312267,delhi,delhi,vivek vihar,True
+46,delhi,delhi,wazirpur,28.6800843,77.1702212,delhi,delhi,wazirpur,28.6801,77.1702,delhi,delhi,wazirpur,28.6800843,77.1702212,delhi,delhi,wazirpur,True
+47,haryana,ambala,patti mehar,30.379758,76.774356,haryana,ambala,patti mehar,30.3798,76.7744,haryana,ambala,patti mehar,30.379758,76.774356,haryana,ambala,patti mehar,True
+48,haryana,bahadurgarh,arya nagar,28.69287,76.93555,haryana,bahadurgarh,arya nagar,28.6929,76.9356,haryana,bahadurgarh,arya nagar,28.69287,76.93555,haryana,bahadurgarh,arya nagar,True
+49,haryana,ballabgarh,nathu colony,28.3405676,77.3193375,haryana,ballabgarh,nathu colony,28.3406,77.3193,haryana,ballabgarh,nathu colony,28.3405676,77.3193375,haryana,ballabgarh,nathu colony,True
+50,haryana,bhiwani,h.b. colony,28.8124818,76.1207938,haryana,bhiwani,h.b. colony,28.8125,76.1208,haryana,bhiwani,h.b. colony,28.8124818,76.1207938,haryana,bhiwani,h.b. colony,True
+51,haryana,charkhi dadri,mini secretariat,28.5779505,76.3112119,haryana,charkhi dadri,mini secretariat,28.578,76.3112,haryana,charkhi dadri,mini secretariat,28.5779505,76.3112119,haryana,charkhi dadri,mini secretariat,True
+52,haryana,dharuhera,municipal corporation office,28.3391,77.318,haryana,dharuhera,municipal corporation office,28.3391,77.318,haryana,dharuhera,municipal corporation office,28.3391,77.318,haryana,dharuhera,municipal corporation office,True
+53,haryana,faridabad,new industrial town,28.3713163,77.2987987,haryana,faridabad,new industrial town,28.3713,77.2988,haryana,faridabad,new industrial town,28.3713163,77.2987987,haryana,faridabad,new industrial town,True
+54,haryana,faridabad,sector 11,28.3759341,77.3185441,haryana,faridabad,sector 11,28.3759,77.3185,haryana,faridabad,sector 11,28.3759341,77.3185441,haryana,faridabad,sector 11,True
+55,haryana,faridabad,sector- 16a,28.4096153,77.3147814,haryana,faridabad,sector- 16a,28.4096,77.3148,haryana,faridabad,sector- 16a,28.4096153,77.3147814,haryana,faridabad,sector- 16a,True
+56,haryana,faridabad,sector 30,28.4427368,77.3204489,haryana,faridabad,sector 30,28.4427,77.3204,haryana,faridabad,sector 30,28.4427368,77.3204489,haryana,faridabad,sector 30,True
+57,haryana,fatehabad,huda sector,29.512699,75.451103,haryana,fatehabad,huda sector,29.5127,75.4511,haryana,fatehabad,huda sector,29.512699,75.451103,haryana,fatehabad,huda sector,True
+58,haryana,gurugram,nise gwal pahari,28.4326891,77.1475435,haryana,gurugram,nise gwal pahari,28.4327,77.1475,haryana,gurugram,nise gwal pahari,28.4326891,77.1475435,haryana,gurugram,nise gwal pahari,True
+59,haryana,gurugram,sector-51,28.4287011,77.0666877,haryana,gurugram,sector-51,28.4287,77.0667,haryana,gurugram,sector-51,28.4287011,77.0666877,haryana,gurugram,sector-51,True
+60,haryana,gurugram,teri gram,28.425267,77.148569,haryana,gurugram,teri gram,28.4253,77.1486,haryana,gurugram,teri gram,28.425267,77.148569,haryana,gurugram,teri gram,True
+61,haryana,gurugram,vikas sadan,28.4568031,77.0014046,haryana,gurugram,vikas sadan,28.4568,77.0014,haryana,gurugram,vikas sadan,28.4568031,77.0014046,haryana,gurugram,vikas sadan,True
+62,haryana,hisar,urban estate-ii,29.140792,75.742052,haryana,hisar,urban estate-ii,29.1408,75.7421,haryana,hisar,urban estate-ii,29.140792,75.742052,haryana,hisar,urban estate-ii,True
+63,haryana,jind,police lines,29.310952,76.3450018,haryana,jind,police lines,29.311,76.345,haryana,jind,police lines,29.310952,76.3450018,haryana,jind,police lines,True
+64,haryana,kaithal,rishi nagar,29.806675,76.413447,haryana,kaithal,rishi nagar,29.8067,76.4134,haryana,kaithal,rishi nagar,29.806675,76.413447,haryana,kaithal,rishi nagar,True
+65,haryana,karnal,sector-12,29.6982508,77.0013135,haryana,karnal,sector-12,29.6983,77.0013,haryana,karnal,sector-12,29.6982508,77.0013135,haryana,karnal,sector-12,True
+66,haryana,kurukshetra,sector-7,29.9698483,76.8733321,haryana,kurukshetra,sector-7,29.9698,76.8733,haryana,kurukshetra,sector-7,29.9698483,76.8733321,haryana,kurukshetra,sector-7,True
+67,haryana,mandikhera(nuh),general hospital,27.9001071,76.9937678,haryana,mandikhera(nuh),general hospital,27.9001,76.9938,haryana,mandikhera(nuh),general hospital,27.9001071,76.9937678,haryana,mandikhera(nuh),general hospital,True
+68,haryana,manesar,sector-2 imt,28.3671851,76.920669,haryana,manesar,sector-2 imt,28.3672,76.9207,haryana,manesar,sector-2 imt,28.3671851,76.920669,haryana,manesar,sector-2 imt,True
+69,haryana,narnaul,shastri nagar,30.3714758,76.7684929,haryana,narnaul,shastri nagar,30.3715,76.7685,haryana,narnaul,shastri nagar,30.3714758,76.7684929,haryana,narnaul,shastri nagar,True
+70,haryana,palwal,shyam nagar,28.1474145,77.3322171,haryana,palwal,shyam nagar,28.1474,77.3322,haryana,palwal,shyam nagar,28.1474145,77.3322171,haryana,palwal,shyam nagar,True
+71,haryana,panchgaon,amity university,28.54186,75.94325,haryana,panchgaon,amity university,28.5419,75.9433,haryana,panchgaon,amity university,28.54186,75.94325,haryana,panchgaon,amity university,True
+72,haryana,panchkula,sector-6,30.7062831,76.8573289,haryana,panchkula,sector-6,30.7063,76.8573,haryana,panchkula,sector-6,30.7062831,76.8573289,haryana,panchkula,sector-6,True
+73,haryana,panipat,sector-18,29.437146,76.9759344,haryana,panipat,sector-18,29.4371,76.9759,haryana,panipat,sector-18,29.437146,76.9759344,haryana,panipat,sector-18,True
+74,haryana,rohtak,md university,28.8902749,76.582572,haryana,rohtak,md university,28.8903,76.5826,haryana,rohtak,md university,28.8902749,76.582572,haryana,rohtak,md university,True
+75,haryana,sirsa,f-block,29.536055,75.017799,haryana,sirsa,f-block,29.5361,75.0178,haryana,sirsa,f-block,29.536055,75.017799,haryana,sirsa,f-block,True
+76,haryana,yamuna nagar,gobind pura,30.1498,77.28598,haryana,yamuna nagar,gobind pura,30.1498,77.286,haryana,yamuna nagar,gobind pura,30.1498,77.28598,haryana,yamuna nagar,gobind pura,True
+77,haryana,sonipat,murthal,29.0396149,77.0894535,haryana,sonipat,murthal,29.0396,77.0895,haryana,sonipat,murthal,29.0396149,77.0894535,haryana,sonipat,murthal,True
+78,himachal pradesh,baddi,himuda complex phase-1,30.939566,76.804034,himachal pradesh,baddi,himuda complex phase-1,30.9396,76.804,himachal pradesh,baddi,himuda complex phase-1,30.939566,76.804034,himachal pradesh,baddi,himuda complex phase-1,True
+79,punjab,amritsar,golden temple,31.6199787,74.8765281,punjab,amritsar,golden temple,31.62,74.8765,punjab,amritsar,golden temple,31.6199787,74.8765281,punjab,amritsar,golden temple,True
+80,punjab,bathinda,hardev nagar,31.3363868,75.5506272,punjab,bathinda,hardev nagar,31.3364,75.5506,punjab,bathinda,hardev nagar,31.3363868,75.5506272,punjab,bathinda,hardev nagar,True
+81,punjab,jalandhar,civil line,31.3230002,75.5797928,punjab,jalandhar,civil line,31.323,75.5798,punjab,jalandhar,civil line,31.3230002,75.5797928,punjab,jalandhar,civil line,True
+82,punjab,khanna,kalal majra,30.653554,76.163428,punjab,khanna,kalal majra,30.6536,76.1634,punjab,khanna,kalal majra,30.653554,76.163428,punjab,khanna,kalal majra,True
+83,punjab,ludhiana,punjab agricultural university,30.9040094,75.8004222,punjab,ludhiana,punjab agricultural university,30.904,75.8004,punjab,ludhiana,punjab agricultural university,30.9040094,75.8004222,punjab,ludhiana,punjab agricultural university,True
+84,punjab,mandi gobindgarh,rimt university,30.6637343,76.3001223,punjab,mandi gobindgarh,rimt university,30.6637,76.3001,punjab,mandi gobindgarh,rimt university,30.6637343,76.3001223,punjab,mandi gobindgarh,rimt university,True
+85,punjab,patiala,model town,30.3453809,76.3689114,punjab,patiala,model town,30.3454,76.3689,punjab,patiala,model town,30.3453809,76.3689114,punjab,patiala,model town,True
+86,punjab,rupnagar,ratanpura,31.024144,76.565614,punjab,rupnagar,ratanpura,31.0241,76.5656,punjab,rupnagar,ratanpura,31.024144,76.565614,punjab,rupnagar,ratanpura,True
+87,rajasthan,delhi,sonia vihar,28.7246009,77.248843,rajasthan,delhi,sonia vihar,28.7246,77.2488,,,,,,,,,False
+88,rajasthan,delhi,sri aurobindo marg,28.54135340485,77.205297122967,rajasthan,delhi,sri aurobindo marg,28.5414,77.2053,,,,,,,,,False
+89,rajasthan,delhi,talkatora garden,28.6238974,77.1993142,rajasthan,delhi,talkatora garden,28.6239,77.1993,,,,,,,,,False
+90,rajasthan,ajmer,civil lines,26.9096783,75.7812494,rajasthan,ajmer,civil lines,26.9097,75.7812,rajasthan,ajmer,civil lines,26.9096783,75.7812494,rajasthan,ajmer,civil lines,True
+91,rajasthan,alwar,moti doongri,27.551326,76.615506,rajasthan,alwar,moti doongri,27.5513,76.6155,rajasthan,alwar,moti doongri,27.551326,76.615506,rajasthan,alwar,moti doongri,True
+92,rajasthan,banswara,rati talai,23.5535883,74.4398012,rajasthan,banswara,rati talai,23.5536,74.4398,rajasthan,banswara,rati talai,23.5535883,74.4398012,rajasthan,banswara,rati talai,True
+93,rajasthan,baran,bamboliya,25.097689,76.441322,rajasthan,baran,bamboliya,25.0977,76.4413,rajasthan,baran,bamboliya,25.097689,76.441322,rajasthan,baran,bamboliya,True
+94,rajasthan,barmer,railway colony,26.462953,74.648901,rajasthan,barmer,railway colony,26.463,74.6489,rajasthan,barmer,railway colony,26.462953,74.648901,rajasthan,barmer,railway colony,True
+95,rajasthan,bharatpur,krishna nagar,27.2133909,77.5142493,rajasthan,bharatpur,krishna nagar,27.2134,77.5142,rajasthan,bharatpur,krishna nagar,27.2133909,77.5142493,rajasthan,bharatpur,krishna nagar,True
+96,rajasthan,bhilwara,pratap nagar,25.3392071,74.6223235,rajasthan,bhilwara,pratap nagar,25.3392,74.6223,rajasthan,bhilwara,pratap nagar,25.3392071,74.6223235,rajasthan,bhilwara,pratap nagar,True
+97,rajasthan,bhiwadi,riico ind. area iii,28.214633518675,76.868230510282,rajasthan,bhiwadi,riico ind. area iii,28.2146,76.8682,rajasthan,bhiwadi,riico ind. area iii,28.214633518675,76.868230510282,rajasthan,bhiwadi,riico ind. area iii,True
+98,rajasthan,bhiwadi,vasundhara nagar uit,28.20504,76.826167,rajasthan,bhiwadi,vasundhara nagar uit,28.205,76.8262,rajasthan,bhiwadi,vasundhara nagar uit,28.20504,76.826167,rajasthan,bhiwadi,vasundhara nagar uit,True
+99,rajasthan,bikaner,mm ground,28.0195984,73.291957,rajasthan,bikaner,mm ground,28.0196,73.292,rajasthan,bikaner,mm ground,28.0195984,73.291957,rajasthan,bikaner,mm ground,True
+100,rajasthan,bundi,new colony,28.3036812,74.9457097,rajasthan,bundi,new colony,28.3037,74.9457,rajasthan,bundi,new colony,28.3036812,74.9457097,rajasthan,bundi,new colony,True
+101,rajasthan,chittorgarh,shastri nagar,24.8924605,74.6212666,rajasthan,chittorgarh,shastri nagar,24.8925,74.6213,rajasthan,chittorgarh,shastri nagar,24.8924605,74.6212666,rajasthan,chittorgarh,shastri nagar,True
+102,rajasthan,churu,subash chowk,26.2772396,73.031902,rajasthan,churu,subash chowk,26.2772,73.0319,rajasthan,churu,subash chowk,26.2772396,73.031902,rajasthan,churu,subash chowk,True
+103,rajasthan,dausa,khatikan mohalla,28.012245,73.306397,rajasthan,dausa,khatikan mohalla,28.0122,73.3064,rajasthan,dausa,khatikan mohalla,28.012245,73.306397,rajasthan,dausa,khatikan mohalla,True
+104,rajasthan,dholpur,raja ganj,26.691636,77.881423,rajasthan,dholpur,raja ganj,26.6916,77.8814,rajasthan,dholpur,raja ganj,26.691636,77.881423,rajasthan,dholpur,raja ganj,True
+105,rajasthan,dungarpur,bhoiwada,23.833935073646,73.713281206275,rajasthan,dungarpur,bhoiwada,23.8339,73.7133,rajasthan,dungarpur,bhoiwada,23.833935073646,73.713281206275,rajasthan,dungarpur,bhoiwada,True
+106,rajasthan,hanumangarh,housing board,29.636451,74.327658,rajasthan,hanumangarh,housing board,29.6365,74.3277,rajasthan,hanumangarh,housing board,29.636451,74.327658,rajasthan,hanumangarh,housing board,True
+107,rajasthan,jaipur,adarsh nagar,26.8986698,75.8163567,rajasthan,jaipur,adarsh nagar,26.8987,75.8164,rajasthan,jaipur,adarsh nagar,26.8986698,75.8163567,rajasthan,jaipur,adarsh nagar,True
+108,rajasthan,jaipur,mansarovar sector-12,26.8756076,75.7509072,rajasthan,jaipur,mansarovar sector-12,26.8756,75.7509,rajasthan,jaipur,mansarovar sector-12,26.8756076,75.7509072,rajasthan,jaipur,mansarovar sector-12,True
+109,rajasthan,jaipur,police commissionerate,26.9160258,75.8015394,rajasthan,jaipur,police commissionerate,26.916,75.8015,rajasthan,jaipur,police commissionerate,26.9160258,75.8015394,rajasthan,jaipur,police commissionerate,True
+110,rajasthan,jaipur,riico sitapura,26.77464,75.82703,rajasthan,jaipur,riico sitapura,26.7746,75.827,rajasthan,jaipur,riico sitapura,26.77464,75.82703,rajasthan,jaipur,riico sitapura,True
+111,rajasthan,jaipur,sector-2 murlipura,27.021972,75.4150915,rajasthan,jaipur,sector-2 murlipura,27.022,75.4151,rajasthan,jaipur,sector-2 murlipura,27.021972,75.4150915,rajasthan,jaipur,sector-2 murlipura,True
+112,rajasthan,jaipur,shastri nagar,26.9460408,75.8023138,rajasthan,jaipur,shastri nagar,26.946,75.8023,rajasthan,jaipur,shastri nagar,26.9460408,75.8023138,rajasthan,jaipur,shastri nagar,True
+113,rajasthan,jaisalmer,sadar bazar,26.923025691288,71.916335883366,rajasthan,jaisalmer,sadar bazar,26.923,71.9163,rajasthan,jaisalmer,sadar bazar,26.923025691288,71.916335883366,rajasthan,jaisalmer,sadar bazar,True
+114,rajasthan,jalore,mudtra sili,25.0294756,72.471024,rajasthan,jalore,mudtra sili,25.0295,72.471,rajasthan,jalore,mudtra sili,25.0294756,72.471024,rajasthan,jalore,mudtra sili,True
+115,rajasthan,jhalawar,rajlaxmi nagar,24.1408681,75.8909054,rajasthan,jhalawar,rajlaxmi nagar,24.1409,75.8909,rajasthan,jhalawar,rajlaxmi nagar,24.1408681,75.8909054,rajasthan,jhalawar,rajlaxmi nagar,True
+116,rajasthan,jhunjhunu,indra nagar,28.1252235,75.3878619,rajasthan,jhunjhunu,indra nagar,28.1252,75.3879,rajasthan,jhunjhunu,indra nagar,28.1252235,75.3878619,rajasthan,jhunjhunu,indra nagar,True
+117,rajasthan,jodhpur,collectorate,26.2919,73.0368,rajasthan,jodhpur,collectorate,26.2919,73.0368,rajasthan,jodhpur,collectorate,26.2919,73.0368,rajasthan,jodhpur,collectorate,True
+118,rajasthan,jodhpur,digari kalan,26.2954437,73.0837877,rajasthan,jodhpur,digari kalan,26.2954,73.0838,rajasthan,jodhpur,digari kalan,26.2954437,73.0837877,rajasthan,jodhpur,digari kalan,True
+119,rajasthan,jodhpur,jhalamand,26.2077707,73.0546294,rajasthan,jodhpur,jhalamand,26.2078,73.0546,rajasthan,jodhpur,jhalamand,26.2077707,73.0546294,rajasthan,jodhpur,jhalamand,True
+120,rajasthan,jodhpur,mandor,26.3507093,73.0420003,rajasthan,jodhpur,mandor,26.3507,73.042,rajasthan,jodhpur,mandor,26.3507093,73.0420003,rajasthan,jodhpur,mandor,True
+121,rajasthan,jodhpur,samrat ashok udhyan,26.2527161,72.9758158,rajasthan,jodhpur,samrat ashok udhyan,26.2527,72.9758,rajasthan,jodhpur,samrat ashok udhyan,26.2527161,72.9758158,rajasthan,jodhpur,samrat ashok udhyan,True
+122,rajasthan,karauli,satyawati vihar,26.5047488,77.0243098,rajasthan,karauli,satyawati vihar,26.5047,77.0243,rajasthan,karauli,satyawati vihar,26.5047488,77.0243098,rajasthan,karauli,satyawati vihar,True
+123,rajasthan,kota,dhanmandi,25.157328,75.853084,rajasthan,kota,dhanmandi,25.1573,75.8531,rajasthan,kota,dhanmandi,25.157328,75.853084,rajasthan,kota,dhanmandi,True
+124,rajasthan,kota,nayapura,24.9355471,76.3697648,rajasthan,kota,nayapura,24.9355,76.3698,rajasthan,kota,nayapura,24.9355471,76.3697648,rajasthan,kota,nayapura,True
+125,rajasthan,kota,shrinath puram,25.1370294,75.8230574,rajasthan,kota,shrinath puram,25.137,75.8231,rajasthan,kota,shrinath puram,25.1370294,75.8230574,rajasthan,kota,shrinath puram,True
+126,rajasthan,nagaur,karni colony,27.211954,73.731352,rajasthan,nagaur,karni colony,27.212,73.7314,rajasthan,nagaur,karni colony,27.211954,73.731352,rajasthan,nagaur,karni colony,True
+127,rajasthan,pali,indira colony vistar,25.771031354701,73.339064581438,rajasthan,pali,indira colony vistar,25.771,73.3391,rajasthan,pali,indira colony vistar,25.771031354701,73.339064581438,rajasthan,pali,indira colony vistar,True
+128,rajasthan,pratapgarh,pragati nagar,26.473147,74.59958,rajasthan,pratapgarh,pragati nagar,26.4731,74.5996,rajasthan,pratapgarh,pragati nagar,26.473147,74.59958,rajasthan,pratapgarh,pragati nagar,True
+129,rajasthan,rajsamand,dhoinda,25.0393354,73.8780301,rajasthan,rajsamand,dhoinda,25.0393,73.878,rajasthan,rajsamand,dhoinda,25.0393354,73.8780301,rajasthan,rajsamand,dhoinda,True
+130,rajasthan,tonk,shastri nagar,26.8824521,75.7812026,rajasthan,tonk,shastri nagar,26.8825,75.7812,rajasthan,tonk,shastri nagar,26.8824521,75.7812026,rajasthan,tonk,shastri nagar,True
+131,rajasthan,udaipur,ashok nagar,24.5863748,73.7042636,rajasthan,udaipur,ashok nagar,24.5864,73.7043,rajasthan,udaipur,ashok nagar,24.5863748,73.7042636,rajasthan,udaipur,ashok nagar,True
+132,rajasthan,sri ganganagar,old city,29.931885251194,73.84785577784,rajasthan,sri ganganagar,old city,29.9319,73.8479,rajasthan,sri ganganagar,old city,29.931885251194,73.84785577784,rajasthan,sri ganganagar,old city,True
+133,rajasthan,sirohi,vedhaynath colony,24.8848,72.8535,rajasthan,sirohi,vedhaynath colony,24.8848,72.8535,rajasthan,sirohi,vedhaynath colony,24.8848,72.8535,rajasthan,sirohi,vedhaynath colony,True
+134,rajasthan,sikar,radhakishan pura,27.613797,75.156794,rajasthan,sikar,radhakishan pura,27.6138,75.1568,rajasthan,sikar,radhakishan pura,27.613797,75.156794,rajasthan,sikar,radhakishan pura,True
+135,rajasthan,sawai madhopur,sahu nagar,26.04547,76.373572,rajasthan,sawai madhopur,sahu nagar,26.0455,76.3736,rajasthan,sawai madhopur,sahu nagar,26.04547,76.373572,rajasthan,sawai madhopur,sahu nagar,True
+136,gujarat,ahmedabad,chandkheda,23.1100643,72.5811205,gujarat,ahmedabad,chandkheda,23.1101,72.5811,gujarat,ahmedabad,chandkheda,23.1100643,72.5811205,gujarat,ahmedabad,chandkheda,True
+137,gujarat,ahmedabad,gyaspur,22.9845276,72.528063,gujarat,ahmedabad,gyaspur,22.9845,72.5281,gujarat,ahmedabad,gyaspur,22.9845276,72.528063,gujarat,ahmedabad,gyaspur,True
+138,gujarat,ahmedabad,maninagar,22.9986596,72.6114013,gujarat,ahmedabad,maninagar,22.9987,72.6114,gujarat,ahmedabad,maninagar,22.9986596,72.6114013,gujarat,ahmedabad,maninagar,True
+139,gujarat,ahmedabad,raikhad,23.0183531,72.5833059,gujarat,ahmedabad,raikhad,23.0184,72.5833,gujarat,ahmedabad,raikhad,23.0183531,72.5833059,gujarat,ahmedabad,raikhad,True
+140,gujarat,ahmedabad,rakhial,23.0200478,72.6341377,gujarat,ahmedabad,rakhial,23.02,72.6341,gujarat,ahmedabad,rakhial,23.0200478,72.6341377,gujarat,ahmedabad,rakhial,True
+141,gujarat,ahmedabad,sac isro bopal,23.0300519,72.4649374,gujarat,ahmedabad,sac isro bopal,23.0301,72.4649,gujarat,ahmedabad,sac isro bopal,23.0300519,72.4649374,gujarat,ahmedabad,sac isro bopal,True
+142,gujarat,ahmedabad,sac isro satellite,23.020795452047,72.516463557507,gujarat,ahmedabad,sac isro satellite,23.0208,72.5165,gujarat,ahmedabad,sac isro satellite,23.020795452047,72.516463557507,gujarat,ahmedabad,sac isro satellite,True
+143,gujarat,ahmedabad,sardar vallabhbhai patel stadium,23.07875,72.61815,gujarat,ahmedabad,sardar vallabhbhai patel stadium,23.0788,72.6182,gujarat,ahmedabad,sardar vallabhbhai patel stadium,23.07875,72.61815,gujarat,ahmedabad,sardar vallabhbhai patel stadium,True
+144,gujarat,ahmedabad,svpi airport hansol,23.082782818335,72.618872513821,gujarat,ahmedabad,svpi airport hansol,23.0828,72.6189,gujarat,ahmedabad,svpi airport hansol,23.082782818335,72.618872513821,gujarat,ahmedabad,svpi airport hansol,True
+145,gujarat,ankleshwar,gidc,21.5970191,73.0322714,gujarat,ankleshwar,gidc,21.597,73.0323,gujarat,ankleshwar,gidc,21.5970191,73.0322714,gujarat,ankleshwar,gidc,True
+146,gujarat,bhavnagar,vidhyanagar,21.753503001091,72.133900678827,gujarat,bhavnagar,vidhyanagar,21.7535,72.1339,gujarat,bhavnagar,vidhyanagar,21.753503001091,72.133900678827,gujarat,bhavnagar,vidhyanagar,True
+147,gujarat,gandhinagar,gift city,23.1629053,72.688695,gujarat,gandhinagar,gift city,23.1629,72.6887,gujarat,gandhinagar,gift city,23.1629053,72.688695,gujarat,gandhinagar,gift city,True
+148,gujarat,gandhinagar,iiphg lekawada,23.25592,72.689312,gujarat,gandhinagar,iiphg lekawada,23.2559,72.6893,gujarat,gandhinagar,iiphg lekawada,23.25592,72.689312,gujarat,gandhinagar,iiphg lekawada,True
+149,gujarat,gandhinagar,sector-10,23.2156209,72.6550405,gujarat,gandhinagar,sector-10,23.2156,72.655,gujarat,gandhinagar,sector-10,23.2156209,72.6550405,gujarat,gandhinagar,sector-10,True
+150,gujarat,mehsana,sadanand nagar,23.594562,72.316531,gujarat,mehsana,sadanand nagar,23.5946,72.3165,gujarat,mehsana,sadanand nagar,23.594562,72.316531,gujarat,mehsana,sadanand nagar,True
+151,gujarat,nandesari,gidc,22.4096375,73.0952745,gujarat,nandesari,gidc,22.4096,73.0953,gujarat,nandesari,gidc,22.4096375,73.0952745,gujarat,nandesari,gidc,True
+152,gujarat,rajkot,mavdi,22.2489964,70.7814562,gujarat,rajkot,mavdi,22.249,70.7815,gujarat,rajkot,mavdi,22.2489964,70.7814562,gujarat,rajkot,mavdi,True
+153,gujarat,surat,katargam,21.2288221,72.8253083,gujarat,surat,katargam,21.2288,72.8253,gujarat,surat,katargam,21.2288221,72.8253083,gujarat,surat,katargam,True
+154,gujarat,surat,science center,21.170051,72.795822,gujarat,surat,science center,21.1701,72.7958,gujarat,surat,science center,21.170051,72.795822,gujarat,surat,science center,True
+155,gujarat,vadodara,bapunagar,22.3149633,73.2120572,gujarat,vadodara,bapunagar,22.315,73.2121,gujarat,vadodara,bapunagar,22.3149633,73.2120572,gujarat,vadodara,bapunagar,True
+156,gujarat,vapi,phase-1 gidc,20.359171,72.97277,gujarat,vapi,phase-1 gidc,20.3592,72.9728,gujarat,vapi,phase-1 gidc,20.359171,72.97277,gujarat,vapi,phase-1 gidc,True
+157,gujarat,vatva,phase-4 gidc,22.9556699,72.6367492,gujarat,vatva,phase-4 gidc,22.9557,72.6367,gujarat,vatva,phase-4 gidc,22.9556699,72.6367492,gujarat,vatva,phase-4 gidc,True
+158,maharashtra,ahmednagar,tarakpur,19.1054435,74.7399001,maharashtra,ahmednagar,tarakpur,19.1054,74.7399,maharashtra,ahmednagar,tarakpur,19.1054435,74.7399001,maharashtra,ahmednagar,tarakpur,True
+159,maharashtra,akola,ramdaspeth,20.7191863,77.004075,maharashtra,akola,ramdaspeth,20.7192,77.0041,maharashtra,akola,ramdaspeth,20.7191863,77.004075,maharashtra,akola,ramdaspeth,True
+160,maharashtra,ambernath,chinchpada,19.2160212,73.1409173,maharashtra,ambernath,chinchpada,19.216,73.1409,maharashtra,ambernath,chinchpada,19.2160212,73.1409173,maharashtra,ambernath,chinchpada,True
+161,maharashtra,amravati,shivneri colony,20.939041,77.786629,maharashtra,amravati,shivneri colony,20.939,77.7866,maharashtra,amravati,shivneri colony,20.939041,77.786629,maharashtra,amravati,shivneri colony,True
+162,maharashtra,amravati,shri shivaji science college,20.945719,77.770448,maharashtra,amravati,shri shivaji science college,20.9457,77.7704,maharashtra,amravati,shri shivaji science college,20.945719,77.770448,maharashtra,amravati,shri shivaji science college,True
+163,maharashtra,aurangabad,midc chilkalthana,19.87934,75.38235,maharashtra,aurangabad,midc chilkalthana,19.8793,75.3824,maharashtra,aurangabad,midc chilkalthana,19.87934,75.38235,maharashtra,aurangabad,midc chilkalthana,True
+164,maharashtra,aurangabad,more chowk waluj,19.8407794,75.2471696,maharashtra,aurangabad,more chowk waluj,19.8408,75.2472,maharashtra,aurangabad,more chowk waluj,19.8407794,75.2471696,maharashtra,aurangabad,more chowk waluj,True
+165,maharashtra,aurangabad,rachnakar colony,19.8645,75.3176,maharashtra,aurangabad,rachnakar colony,19.8645,75.3176,maharashtra,aurangabad,rachnakar colony,19.8645,75.3176,maharashtra,aurangabad,rachnakar colony,True
+166,maharashtra,badlapur,katrap,19.1644727,73.2283273,maharashtra,badlapur,katrap,19.1645,73.2283,maharashtra,badlapur,katrap,19.1644727,73.2283273,maharashtra,badlapur,katrap,True
+167,maharashtra,beed,bir,18.833333,75.75,maharashtra,beed,bir,18.8333,75.75,maharashtra,beed,bir,18.833333,75.75,maharashtra,beed,bir,True
+168,maharashtra,belapur,cbd belapur,19.0190244,73.0390629,maharashtra,belapur,cbd belapur,19.019,73.0391,maharashtra,belapur,cbd belapur,19.0190244,73.0390629,maharashtra,belapur,cbd belapur,True
+169,maharashtra,bhiwandi,gokul nagar,19.492656,73.034291,maharashtra,bhiwandi,gokul nagar,19.4927,73.0343,maharashtra,bhiwandi,gokul nagar,19.492656,73.034291,maharashtra,bhiwandi,gokul nagar,True
+170,maharashtra,boisar,khaira,19.786354172784,72.762972194009,maharashtra,boisar,khaira,19.7864,72.763,maharashtra,boisar,khaira,19.786354172784,72.762972194009,maharashtra,boisar,khaira,True
+171,maharashtra,chandrapur,midc khutala,19.9777956,79.2363327,maharashtra,chandrapur,midc khutala,19.9778,79.2363,maharashtra,chandrapur,midc khutala,19.9777956,79.2363327,maharashtra,chandrapur,midc khutala,True
+172,maharashtra,dhule,deopur,20.9176811,74.7816825,maharashtra,dhule,deopur,20.9177,74.7817,maharashtra,dhule,deopur,20.9176811,74.7816825,maharashtra,dhule,deopur,True
+173,maharashtra,dombivli,kalu nagar,19.2207833,73.0774557,maharashtra,dombivli,kalu nagar,19.2208,73.0775,maharashtra,dombivli,kalu nagar,19.2207833,73.0774557,maharashtra,dombivli,kalu nagar,True
+174,maharashtra,hingoli,ashta vinayak nagar,20.5082078,76.1935882,maharashtra,hingoli,ashta vinayak nagar,20.5082,76.1936,maharashtra,hingoli,ashta vinayak nagar,20.5082078,76.1935882,maharashtra,hingoli,ashta vinayak nagar,True
+175,maharashtra,jalgaon,prabhat colony,21.0545844,75.7737198,maharashtra,jalgaon,prabhat colony,21.0546,75.7737,maharashtra,jalgaon,prabhat colony,21.0545844,75.7737198,maharashtra,jalgaon,prabhat colony,True
+176,maharashtra,jalna,old midc,19.8619999,75.9110029,maharashtra,jalna,old midc,19.862,75.911,maharashtra,jalna,old midc,19.8619999,75.9110029,maharashtra,jalna,old midc,True
+177,maharashtra,kalyan,khadakpada,19.2568987,73.1328761,maharashtra,kalyan,khadakpada,19.2569,73.1329,maharashtra,kalyan,khadakpada,19.2568987,73.1328761,maharashtra,kalyan,khadakpada,True
+178,maharashtra,kalyan,pimpleshwar mandir,20.431408,74.008802,maharashtra,kalyan,pimpleshwar mandir,20.4314,74.0088,maharashtra,kalyan,pimpleshwar mandir,20.431408,74.008802,maharashtra,kalyan,pimpleshwar mandir,True
+179,maharashtra,kolhapur,shivaji university,16.6779671,74.2515616,maharashtra,kolhapur,shivaji university,16.678,74.2516,maharashtra,kolhapur,shivaji university,16.6779671,74.2515616,maharashtra,kolhapur,shivaji university,True
+180,maharashtra,kolhapur,sinchan bhavan,16.7138241,74.2417956,maharashtra,kolhapur,sinchan bhavan,16.7138,74.2418,maharashtra,kolhapur,sinchan bhavan,16.7138241,74.2417956,maharashtra,kolhapur,sinchan bhavan,True
+181,maharashtra,latur,sawe wadi,18.4036372,76.575357,maharashtra,latur,sawe wadi,18.4036,76.5754,maharashtra,latur,sawe wadi,18.4036372,76.575357,maharashtra,latur,sawe wadi,True
+182,maharashtra,mahad,kamble tarf birwadi,18.1077087,73.4736197,maharashtra,mahad,kamble tarf birwadi,18.1077,73.4736,maharashtra,mahad,kamble tarf birwadi,18.1077087,73.4736197,maharashtra,mahad,kamble tarf birwadi,True
+183,maharashtra,malegaon,mahesh nagar,19.877606,75.346412,maharashtra,malegaon,mahesh nagar,19.8776,75.3464,maharashtra,malegaon,mahesh nagar,19.877606,75.346412,maharashtra,malegaon,mahesh nagar,True
+184,maharashtra,mira-bhayandar,bhayandar west,19.2981574,72.8631149,maharashtra,mira-bhayandar,bhayandar west,19.2982,72.8631,maharashtra,mira-bhayandar,bhayandar west,19.2981574,72.8631149,maharashtra,mira-bhayandar,bhayandar west,True
+185,maharashtra,mumbai,bandra kurla complex,19.0606629,72.8546797,maharashtra,mumbai,bandra kurla complex,19.0607,72.8547,maharashtra,mumbai,bandra kurla complex,19.0606629,72.8546797,maharashtra,mumbai,bandra kurla complex,True
+186,maharashtra,mumbai,bandra,19.0549792,72.8402203,maharashtra,mumbai,bandra,19.055,72.8402,maharashtra,mumbai,bandra,19.0549792,72.8402203,maharashtra,mumbai,bandra,True
+187,maharashtra,mumbai,borivali east,19.2187187,72.8654856,maharashtra,mumbai,borivali east,19.2187,72.8655,maharashtra,mumbai,borivali east,19.2187187,72.8654856,maharashtra,mumbai,borivali east,True
+188,maharashtra,mumbai,byculla,18.9766219,72.8327936,maharashtra,mumbai,byculla,18.9766,72.8328,maharashtra,mumbai,byculla,18.9766219,72.8327936,maharashtra,mumbai,byculla,True
+189,maharashtra,mumbai,chakala-andheri east,19.1136556,72.8585799,maharashtra,mumbai,chakala-andheri east,19.1137,72.8586,maharashtra,mumbai,chakala-andheri east,19.1136556,72.8585799,maharashtra,mumbai,chakala-andheri east,True
+190,maharashtra,mumbai,chembur,19.054818,72.8979713,maharashtra,mumbai,chembur,19.0548,72.898,maharashtra,mumbai,chembur,19.054818,72.8979713,maharashtra,mumbai,chembur,True
+191,maharashtra,mumbai,chhatrapati shivaji intl. airport (t2),19.09883,72.8745641,maharashtra,mumbai,chhatrapati shivaji intl. airport (t2),19.0988,72.8746,maharashtra,mumbai,chhatrapati shivaji intl. airport (t2),19.09883,72.8745641,maharashtra,mumbai,chhatrapati shivaji intl. airport (t2),True
+192,maharashtra,mumbai,colaba,18.915091,72.8259691,maharashtra,mumbai,colaba,18.9151,72.826,maharashtra,mumbai,colaba,18.915091,72.8259691,maharashtra,mumbai,colaba,True
+193,maharashtra,mumbai,deonar,19.0475502,72.9051895,maharashtra,mumbai,deonar,19.0476,72.9052,maharashtra,mumbai,deonar,19.0475502,72.9051895,maharashtra,mumbai,deonar,True
+194,maharashtra,mumbai,ghatkopar,19.0856928,72.9083668,maharashtra,mumbai,ghatkopar,19.0857,72.9084,maharashtra,mumbai,ghatkopar,19.0856928,72.9083668,maharashtra,mumbai,ghatkopar,True
+195,maharashtra,mumbai,kandivali east,19.2051958,72.8626165,maharashtra,mumbai,kandivali east,19.2052,72.8626,maharashtra,mumbai,kandivali east,19.2051958,72.8626165,maharashtra,mumbai,kandivali east,True
+196,maharashtra,mumbai,kandivali west,19.2140139,72.8372919,maharashtra,mumbai,kandivali west,19.214,72.8373,maharashtra,mumbai,kandivali west,19.2140139,72.8372919,maharashtra,mumbai,kandivali west,True
+197,maharashtra,mumbai,kherwadi bandra east,19.0592671,72.861326,maharashtra,mumbai,kherwadi bandra east,19.0593,72.8613,maharashtra,mumbai,kherwadi bandra east,19.0592671,72.861326,maharashtra,mumbai,kherwadi bandra east,True
+198,maharashtra,mumbai,khindipada-bhandup west,19.1605651,72.9289692,maharashtra,mumbai,khindipada-bhandup west,19.1606,72.929,maharashtra,mumbai,khindipada-bhandup west,19.1605651,72.9289692,maharashtra,mumbai,khindipada-bhandup west,True
+199,maharashtra,mumbai,kurla,19.0652797,72.8793805,maharashtra,mumbai,kurla,19.0653,72.8794,maharashtra,mumbai,kurla,19.0652797,72.8793805,maharashtra,mumbai,kurla,True
+200,maharashtra,mumbai,malad west,19.1852851,72.8358611,maharashtra,mumbai,malad west,19.1853,72.8359,maharashtra,mumbai,malad west,19.1852851,72.8358611,maharashtra,mumbai,malad west,True
+201,maharashtra,mumbai,mazgaon,18.9697337,72.8406201,maharashtra,mumbai,mazgaon,18.9697,72.8406,maharashtra,mumbai,mazgaon,18.9697337,72.8406201,maharashtra,mumbai,mazgaon,True
+202,maharashtra,mumbai,mindspace-malad west,19.1847848,72.834135,maharashtra,mumbai,mindspace-malad west,19.1848,72.8341,maharashtra,mumbai,mindspace-malad west,19.1847848,72.834135,maharashtra,mumbai,mindspace-malad west,True
+203,maharashtra,mumbai,mulund west,19.1719717,72.9511956,maharashtra,mumbai,mulund west,19.172,72.9512,maharashtra,mumbai,mulund west,19.1719717,72.9511956,maharashtra,mumbai,mulund west,True
+204,maharashtra,mumbai,navy nagar-colaba,18.9074266,72.8083029,maharashtra,mumbai,navy nagar-colaba,18.9074,72.8083,maharashtra,mumbai,navy nagar-colaba,18.9074266,72.8083029,maharashtra,mumbai,navy nagar-colaba,True
+205,maharashtra,mumbai,powai,19.1187195,72.9073476,maharashtra,mumbai,powai,19.1187,72.9073,maharashtra,mumbai,powai,19.1187195,72.9073476,maharashtra,mumbai,powai,True
+206,maharashtra,mumbai,sewri,18.9987796,72.8544218,maharashtra,mumbai,sewri,18.9988,72.8544,maharashtra,mumbai,sewri,18.9987796,72.8544218,maharashtra,mumbai,sewri,True
+207,maharashtra,mumbai,shivaji nagar,19.0637885,72.9249,maharashtra,mumbai,shivaji nagar,19.0638,72.9249,maharashtra,mumbai,shivaji nagar,19.0637885,72.9249,maharashtra,mumbai,shivaji nagar,True
+208,maharashtra,mumbai,siddharth nagar-worli,18.996155,72.814352,maharashtra,mumbai,siddharth nagar-worli,18.9962,72.8144,maharashtra,mumbai,siddharth nagar-worli,18.996155,72.814352,maharashtra,mumbai,siddharth nagar-worli,True
+209,maharashtra,mumbai,sion,19.0465213,72.8632834,maharashtra,mumbai,sion,19.0465,72.8633,maharashtra,mumbai,sion,19.0465213,72.8632834,maharashtra,mumbai,sion,True
+210,maharashtra,mumbai,vasai west,19.10066347993,72.84058026636,maharashtra,mumbai,vasai west,19.1007,72.8406,maharashtra,mumbai,vasai west,19.10066347993,72.84058026636,maharashtra,mumbai,vasai west,True
+211,maharashtra,mumbai,vile parle west,19.103908,72.840301,maharashtra,mumbai,vile parle west,19.1039,72.8403,maharashtra,mumbai,vile parle west,19.103908,72.840301,maharashtra,mumbai,vile parle west,True
+212,maharashtra,mumbai,worli,19.0117388,72.8178706,maharashtra,mumbai,worli,19.0117,72.8179,maharashtra,mumbai,worli,19.0117388,72.8178706,maharashtra,mumbai,worli,True
+213,maharashtra,nagpur,ambazari,21.0521325,78.8359702,maharashtra,nagpur,ambazari,21.0521,78.836,maharashtra,nagpur,ambazari,21.0521325,78.8359702,maharashtra,nagpur,ambazari,True
+214,maharashtra,nagpur,mahal,21.1429969,79.1101819,maharashtra,nagpur,mahal,21.143,79.1102,maharashtra,nagpur,mahal,21.1429969,79.1101819,maharashtra,nagpur,mahal,True
+215,maharashtra,nagpur,opp gpo civil lines,21.1536948,79.077852,maharashtra,nagpur,opp gpo civil lines,21.1537,79.0779,maharashtra,nagpur,opp gpo civil lines,21.1536948,79.077852,maharashtra,nagpur,opp gpo civil lines,True
+216,maharashtra,nagpur,ram nagar,21.1410307,79.0551849,maharashtra,nagpur,ram nagar,21.141,79.0552,maharashtra,nagpur,ram nagar,21.1410307,79.0551849,maharashtra,nagpur,ram nagar,True
+217,maharashtra,nanded,sneh nagar,20.2389484,79.002397,maharashtra,nanded,sneh nagar,20.2389,79.0024,maharashtra,nanded,sneh nagar,20.2389484,79.002397,maharashtra,nanded,sneh nagar,True
+218,maharashtra,nashik,gangapur road,20.0082442,73.7691033,maharashtra,nashik,gangapur road,20.0082,73.7691,maharashtra,nashik,gangapur road,20.0082442,73.7691033,maharashtra,nashik,gangapur road,True
+219,maharashtra,nashik,hirawadi,20.0113103,73.804047,maharashtra,nashik,hirawadi,20.0113,73.804,maharashtra,nashik,hirawadi,20.0113103,73.804047,maharashtra,nashik,hirawadi,True
+220,maharashtra,nashik,midc ambad,19.960317,73.739106,maharashtra,nashik,midc ambad,19.9603,73.7391,maharashtra,nashik,midc ambad,19.960317,73.739106,maharashtra,nashik,midc ambad,True
+221,maharashtra,nashik,pandav nagari,19.9579704,73.7797063,maharashtra,nashik,pandav nagari,19.958,73.7797,maharashtra,nashik,pandav nagari,19.9579704,73.7797063,maharashtra,nashik,pandav nagari,True
+222,maharashtra,navi mumbai,airoli,19.1585147,72.9994019,maharashtra,navi mumbai,airoli,19.1585,72.9994,maharashtra,navi mumbai,airoli,19.1585147,72.9994019,maharashtra,navi mumbai,airoli,True
+223,maharashtra,navi mumbai,kopripada-vashi,19.03681,73.01582,maharashtra,navi mumbai,kopripada-vashi,19.0368,73.0158,maharashtra,navi mumbai,kopripada-vashi,19.03681,73.01582,maharashtra,navi mumbai,kopripada-vashi,True
+223,maharashtra,navi mumbai,kopripada-vashi,19.03681,73.01582,maharashtra,navi mumbai,kopripada-vashi,19.0368,73.0158,maharashtra,navi mumbai,tondare-taloja,19.03681,73.01582,maharashtra,navi mumbai,tondare-taloja,True
+224,maharashtra,navi mumbai,mahape,19.1093012,73.0235724,maharashtra,navi mumbai,mahape,19.1093,73.0236,maharashtra,navi mumbai,mahape,19.1093012,73.0235724,maharashtra,navi mumbai,mahape,True
+225,maharashtra,navi mumbai,nerul,19.0335938,73.018164,maharashtra,navi mumbai,nerul,19.0336,73.0182,maharashtra,navi mumbai,nerul,19.0335938,73.018164,maharashtra,navi mumbai,nerul,True
+226,maharashtra,navi mumbai,sanpada,19.0659774,73.0095329,maharashtra,navi mumbai,sanpada,19.066,73.0095,maharashtra,navi mumbai,sanpada,19.0659774,73.0095329,maharashtra,navi mumbai,sanpada,True
+227,maharashtra,navi mumbai,sector-19a nerul,19.0310419,73.0356567,maharashtra,navi mumbai,sector-19a nerul,19.031,73.0357,maharashtra,navi mumbai,sector-19a nerul,19.0310419,73.0356567,maharashtra,navi mumbai,sector-19a nerul,True
+228,maharashtra,navi mumbai,sector-2e kalamboli,19.025811,73.103898,maharashtra,navi mumbai,sector-2e kalamboli,19.0258,73.1039,maharashtra,navi mumbai,sector-2e kalamboli,19.025811,73.103898,maharashtra,navi mumbai,sector-2e kalamboli,True
+229,maharashtra,navi mumbai,tondare-taloja,19.03681,73.01582,maharashtra,navi mumbai,tondare-taloja,19.0368,73.0158,maharashtra,navi mumbai,kopripada-vashi,19.03681,73.01582,maharashtra,navi mumbai,kopripada-vashi,True
+229,maharashtra,navi mumbai,tondare-taloja,19.03681,73.01582,maharashtra,navi mumbai,tondare-taloja,19.0368,73.0158,maharashtra,navi mumbai,tondare-taloja,19.03681,73.01582,maharashtra,navi mumbai,tondare-taloja,True
+230,maharashtra,parbhani,masoom colony,19.25863,76.7741346,maharashtra,parbhani,masoom colony,19.2586,76.7741,maharashtra,parbhani,masoom colony,19.25863,76.7741346,maharashtra,parbhani,masoom colony,True
+231,maharashtra,pune,alandi,18.6772446,73.8981129,maharashtra,pune,alandi,18.6772,73.8981,maharashtra,pune,alandi,18.6772446,73.8981129,maharashtra,pune,alandi,True
+232,maharashtra,pune,bhosari,18.6210093,73.8501298,maharashtra,pune,bhosari,18.621,73.8501,maharashtra,pune,bhosari,18.6210093,73.8501298,maharashtra,pune,bhosari,True
+233,maharashtra,pune,bhumkar nagar,18.6030272,73.7494134,maharashtra,pune,bhumkar nagar,18.603,73.7494,maharashtra,pune,bhumkar nagar,18.6030272,73.7494134,maharashtra,pune,bhumkar nagar,True
+234,maharashtra,pimpri chinchwad,gavalinagar,18.6316654,73.7937175,maharashtra,pimpri chinchwad,gavalinagar,18.6317,73.7937,maharashtra,pimpri chinchwad,gavalinagar,18.6316654,73.7937175,maharashtra,pimpri chinchwad,gavalinagar,True
+235,maharashtra,pimpri chinchwad,park street wakad,18.598385795347,73.780473763114,maharashtra,pimpri chinchwad,park street wakad,18.5984,73.7805,maharashtra,pimpri chinchwad,park street wakad,18.598385795347,73.780473763114,maharashtra,pimpri chinchwad,park street wakad,True
+236,maharashtra,pimpri-chinchwad,savta mali nagar,18.614954,73.800349,maharashtra,pimpri-chinchwad,savta mali nagar,18.615,73.8003,maharashtra,pimpri-chinchwad,savta mali nagar,18.614954,73.800349,maharashtra,pimpri-chinchwad,savta mali nagar,True
+237,maharashtra,pimpri chinchwad,thergaon,18.61867,73.80375,maharashtra,pimpri chinchwad,thergaon,18.6187,73.8037,maharashtra,pimpri chinchwad,thergaon,18.61867,73.80375,maharashtra,pimpri chinchwad,thergaon,True
+238,maharashtra,pune,transport nagar-nigdi,18.6639272,73.7676499,maharashtra,pune,transport nagar-nigdi,18.6639,73.7676,maharashtra,pune,transport nagar-nigdi,18.6639272,73.7676499,maharashtra,pune,transport nagar-nigdi,True
+239,maharashtra,pune,dhankawadi,18.4654198,73.850152,maharashtra,pune,dhankawadi,18.4654,73.8502,maharashtra,pune,dhankawadi,18.4654198,73.850152,maharashtra,pune,dhankawadi,True
+240,maharashtra,pune,hadapsar,18.5007741,73.9379146,maharashtra,pune,hadapsar,18.5008,73.9379,maharashtra,pune,hadapsar,18.5007741,73.9379146,maharashtra,pune,hadapsar,True
+241,maharashtra,pune,karve road,18.5072668,73.8284606,maharashtra,pune,karve road,18.5073,73.8285,maharashtra,pune,karve road,18.5072668,73.8284606,maharashtra,pune,karve road,True
+242,maharashtra,pune,katraj dairy,18.4472362,73.8097175,maharashtra,pune,katraj dairy,18.4472,73.8097,maharashtra,pune,katraj dairy,18.4472362,73.8097175,maharashtra,pune,katraj dairy,True
+243,maharashtra,pune,mhada colony,18.1382308,73.8399445,maharashtra,pune,mhada colony,18.1382,73.8399,maharashtra,pune,mhada colony,18.1382308,73.8399445,maharashtra,pune,mhada colony,True
+244,maharashtra,pune,mit-kothrud,18.5160175,73.8156554,maharashtra,pune,mit-kothrud,18.516,73.8157,,,,,,,,,False
+245,maharashtra,pune,panchawati pashan,18.5306136,73.8123508,maharashtra,pune,panchawati pashan,18.5306,73.8124,maharashtra,pune,panchawati pashan,18.5306136,73.8123508,maharashtra,pune,panchawati pashan,True
+246,maharashtra,pune,revenue colony-shivajinagar,18.5295572,73.8491406,maharashtra,pune,revenue colony-shivajinagar,18.5296,73.8491,maharashtra,pune,revenue colony-shivajinagar,18.5295572,73.8491406,maharashtra,pune,revenue colony-shivajinagar,True
+247,maharashtra,pune,savitribai phule pune university,18.5528441,73.8266441,maharashtra,pune,savitribai phule pune university,18.5528,73.8266,maharashtra,pune,savitribai phule pune university,18.5528441,73.8266441,maharashtra,pune,savitribai phule pune university,True
+248,maharashtra,sangli,vijay nagar,16.7791503,74.6981692,maharashtra,sangli,vijay nagar,16.7792,74.6982,maharashtra,sangli,vijay nagar,16.7791503,74.6981692,maharashtra,sangli,vijay nagar,True
+249,maharashtra,solapur,dnyaneshwar nagar,17.628303816369,75.912232285325,maharashtra,solapur,dnyaneshwar nagar,17.6283,75.9122,maharashtra,solapur,dnyaneshwar nagar,17.628303816369,75.912232285325,maharashtra,solapur,dnyaneshwar nagar,True
+250,maharashtra,solapur,ratandeep housing society,17.6526539,75.9090966,maharashtra,solapur,ratandeep housing society,17.6527,75.9091,maharashtra,solapur,ratandeep housing society,17.6526539,75.9090966,maharashtra,solapur,ratandeep housing society,True
+251,maharashtra,solapur,solapur,17.6699734,75.9008118,maharashtra,solapur,solapur,17.67,75.9008,maharashtra,solapur,solapur,17.6699734,75.9008118,maharashtra,solapur,solapur,True
+252,maharashtra,thane,kasarvadavali,19.2704158,72.969082,maharashtra,thane,kasarvadavali,19.2704,72.9691,maharashtra,thane,kasarvadavali,19.2704158,72.969082,maharashtra,thane,kasarvadavali,True
+253,maharashtra,thane,upvan fort,19.221846,72.9573578,maharashtra,thane,upvan fort,19.2218,72.9574,maharashtra,thane,upvan fort,19.221846,72.9573578,maharashtra,thane,upvan fort,True
+254,maharashtra,ulhasnagar,sidhi vinayak nagar,19.2224765,73.1653653,maharashtra,ulhasnagar,sidhi vinayak nagar,19.2225,73.1654,maharashtra,ulhasnagar,sidhi vinayak nagar,19.2224765,73.1653653,maharashtra,ulhasnagar,sidhi vinayak nagar,True
+255,maharashtra,ulhasnagar,vithalwadi,19.2284195,73.1491076,maharashtra,ulhasnagar,vithalwadi,19.2284,73.1491,maharashtra,ulhasnagar,vithalwadi,19.2284195,73.1491076,maharashtra,ulhasnagar,vithalwadi,True
+256,maharashtra,virar,bolinj,19.4445163,72.7942676,maharashtra,virar,bolinj,19.4445,72.7943,maharashtra,virar,bolinj,19.4445163,72.7942676,maharashtra,virar,bolinj,True
+257,chandigarh,chandigarh,sector 22,30.7334256,76.7713451,chandigarh,chandigarh,sector 22,30.7334,76.7713,chandigarh,chandigarh,sector 22,30.7334256,76.7713451,chandigarh,chandigarh,sector 22,True
+258,chandigarh,chandigarh,sector-25,30.7516466,76.7567324,chandigarh,chandigarh,sector-25,30.7516,76.7567,chandigarh,chandigarh,sector-25,30.7516466,76.7567324,chandigarh,chandigarh,sector-25,True
+259,chandigarh,chandigarh,sector-53,30.7192448,76.7321463,chandigarh,chandigarh,sector-53,30.7192,76.7321,chandigarh,chandigarh,sector-53,30.7192448,76.7321463,chandigarh,chandigarh,sector-53,True
+260,uttarakhand,dehradun,doon university,30.2673077,78.0453321,uttarakhand,dehradun,doon university,30.2673,78.0453,uttarakhand,dehradun,doon university,30.2673077,78.0453321,uttarakhand,dehradun,doon university,True
+261,uttarakhand,kashipur,govt. girls inter college,30.332734,78.050561,uttarakhand,kashipur,govt. girls inter college,30.3327,78.0506,uttarakhand,kashipur,govt. girls inter college,30.332734,78.050561,uttarakhand,kashipur,govt. girls inter college,True
+262,uttarakhand,rishikesh,shivaji nagar,30.093164,78.288478,uttarakhand,rishikesh,shivaji nagar,30.0932,78.2885,uttarakhand,rishikesh,shivaji nagar,30.093164,78.288478,uttarakhand,rishikesh,shivaji nagar,True
+263,uttar pradesh,agra,manoharpur,27.2354644,78.0275764,uttar pradesh,agra,manoharpur,27.2355,78.0276,uttar pradesh,agra,manoharpur,27.2354644,78.0275764,uttar pradesh,agra,manoharpur,True
+264,uttar pradesh,agra,rohta,27.1037897,77.9960679,uttar pradesh,agra,rohta,27.1038,77.9961,uttar pradesh,agra,rohta,27.1037897,77.9960679,uttar pradesh,agra,rohta,True
+265,uttar pradesh,agra,sanjay palace,27.200568394756,78.005525660794,uttar pradesh,agra,sanjay palace,27.2006,78.0055,uttar pradesh,agra,sanjay palace,27.200568394756,78.005525660794,uttar pradesh,agra,sanjay palace,True
+266,uttar pradesh,agra,sector-3b avas vikas colony,27.2100588,77.9543341,uttar pradesh,agra,sector-3b avas vikas colony,27.2101,77.9543,uttar pradesh,agra,sector-3b avas vikas colony,27.2100588,77.9543341,uttar pradesh,agra,sector-3b avas vikas colony,True
+267,uttar pradesh,agra,shahjahan garden,27.1745153,78.0269785,uttar pradesh,agra,shahjahan garden,27.1745,78.027,uttar pradesh,agra,shahjahan garden,27.1745153,78.0269785,uttar pradesh,agra,shahjahan garden,True
+268,uttar pradesh,agra,shastripuram,27.2191958,77.9173773,uttar pradesh,agra,shastripuram,27.2192,77.9174,uttar pradesh,agra,shastripuram,27.2191958,77.9173773,uttar pradesh,agra,shastripuram,True
+269,uttar pradesh,baghpat,sardar patel inter college,28.5483978,77.5138317,uttar pradesh,baghpat,sardar patel inter college,28.5484,77.5138,uttar pradesh,baghpat,sardar patel inter college,28.5483978,77.5138317,uttar pradesh,baghpat,sardar patel inter college,True
+270,uttar pradesh,bareilly,civil lines,28.3534924,79.4137658,uttar pradesh,bareilly,civil lines,28.3535,79.4138,uttar pradesh,bareilly,civil lines,28.3534924,79.4137658,uttar pradesh,bareilly,civil lines,True
+271,uttar pradesh,bareilly,rajendra nagar,28.38645,79.42816,uttar pradesh,bareilly,rajendra nagar,28.3864,79.4282,uttar pradesh,bareilly,rajendra nagar,28.38645,79.42816,uttar pradesh,bareilly,rajendra nagar,True
+272,uttar pradesh,bulandshahr,yamunapuram,28.408813,77.829429,uttar pradesh,bulandshahr,yamunapuram,28.4088,77.8294,uttar pradesh,bulandshahr,yamunapuram,28.408813,77.829429,uttar pradesh,bulandshahr,yamunapuram,True
+273,uttar pradesh,firozabad,nagla bhau,27.16905,78.37547,uttar pradesh,firozabad,nagla bhau,27.169,78.3755,uttar pradesh,firozabad,nagla bhau,27.16905,78.37547,uttar pradesh,firozabad,nagla bhau,True
+274,uttar pradesh,firozabad,vibhab nagar,27.1658,78.390921,uttar pradesh,firozabad,vibhab nagar,27.1658,78.3909,uttar pradesh,firozabad,vibhab nagar,27.1658,78.390921,uttar pradesh,firozabad,vibhab nagar,True
+275,uttar pradesh,ghaziabad,indirapuram,28.6380466,77.3644168,uttar pradesh,ghaziabad,indirapuram,28.638,77.3644,uttar pradesh,ghaziabad,indirapuram,28.6380466,77.3644168,uttar pradesh,ghaziabad,indirapuram,True
+276,uttar pradesh,ghaziabad,loni,28.7317295,77.2900919,uttar pradesh,ghaziabad,loni,28.7317,77.2901,uttar pradesh,ghaziabad,loni,28.7317295,77.2900919,uttar pradesh,ghaziabad,loni,True
+277,uttar pradesh,ghaziabad,sanjay nagar,28.6313989,77.4709115,uttar pradesh,ghaziabad,sanjay nagar,28.6314,77.4709,uttar pradesh,ghaziabad,sanjay nagar,28.6313989,77.4709115,uttar pradesh,ghaziabad,sanjay nagar,True
+278,uttar pradesh,ghaziabad,vasundhara,28.6619725,77.3732972,uttar pradesh,ghaziabad,vasundhara,28.662,77.3733,uttar pradesh,ghaziabad,vasundhara,28.6619725,77.3732972,uttar pradesh,ghaziabad,vasundhara,True
+279,uttar pradesh,,knowledge park,28.4713045,77.4885867,uttar pradesh,nan,knowledge park,28.4713,77.4886,uttar pradesh,,knowledge park,28.4713045,77.4885867,uttar pradesh,nan,knowledge park,True
+280,uttar pradesh,hapur,anand vihar,28.8252637,77.5637493,uttar pradesh,hapur,anand vihar,28.8253,77.5637,uttar pradesh,hapur,anand vihar,28.8252637,77.5637493,uttar pradesh,hapur,anand vihar,True
+281,uttar pradesh,jhansi,shivaji nagar,25.451417,78.595335,uttar pradesh,jhansi,shivaji nagar,25.4514,78.5953,uttar pradesh,jhansi,shivaji nagar,25.451417,78.595335,uttar pradesh,jhansi,shivaji nagar,True
+282,uttar pradesh,kanpur,fti kidwai nagar,26.4186688,80.3460357,uttar pradesh,kanpur,fti kidwai nagar,26.4187,80.346,uttar pradesh,kanpur,fti kidwai nagar,26.4186688,80.3460357,uttar pradesh,kanpur,fti kidwai nagar,True
+283,uttar pradesh,kanpur,iitk,26.513188,80.2364843,uttar pradesh,kanpur,iitk,26.5132,80.2365,,,,,,,,,False
+284,uttar pradesh,kanpur,nehru nagar,26.4722201,80.3241388,uttar pradesh,kanpur,nehru nagar,26.4722,80.3241,uttar pradesh,kanpur,nehru nagar,26.4722201,80.3241388,uttar pradesh,kanpur,nehru nagar,True
+285,uttar pradesh,kanpur,nsi kalyanpur,26.5063999,80.2519665,uttar pradesh,kanpur,nsi kalyanpur,26.5064,80.252,uttar pradesh,kanpur,nsi kalyanpur,26.5063999,80.2519665,uttar pradesh,kanpur,nsi kalyanpur,True
+286,uttar pradesh,khurja,kalindi kunj,28.5576497,77.3218574,uttar pradesh,khurja,kalindi kunj,28.5576,77.3219,uttar pradesh,khurja,kalindi kunj,28.5576497,77.3218574,uttar pradesh,khurja,kalindi kunj,True
+287,uttar pradesh,lucknow,b r ambedkar university,26.764459,80.9270652,uttar pradesh,lucknow,b r ambedkar university,26.7645,80.9271,uttar pradesh,lucknow,b r ambedkar university,26.764459,80.9270652,uttar pradesh,lucknow,b r ambedkar university,True
+288,uttar pradesh,lucknow,gomti nagar,26.8611743,81.0039196,uttar pradesh,lucknow,gomti nagar,26.8612,81.0039,uttar pradesh,lucknow,gomti nagar,26.8611743,81.0039196,uttar pradesh,lucknow,gomti nagar,True
+289,uttar pradesh,lucknow,kendriya vidyalaya,26.8525863,80.9961223,uttar pradesh,lucknow,kendriya vidyalaya,26.8526,80.9961,uttar pradesh,lucknow,kendriya vidyalaya,26.8525863,80.9961223,uttar pradesh,lucknow,kendriya vidyalaya,True
+290,uttar pradesh,lucknow,kukrail picnic spot-1,26.883015790931,80.959397023309,uttar pradesh,lucknow,kukrail picnic spot-1,26.883,80.9594,uttar pradesh,lucknow,kukrail picnic spot-1,26.883015790931,80.959397023309,uttar pradesh,lucknow,kukrail picnic spot-1,True
+291,uttar pradesh,lucknow,lalbagh,26.7908341,80.8701804,uttar pradesh,lucknow,lalbagh,26.7908,80.8702,uttar pradesh,lucknow,lalbagh,26.7908341,80.8701804,uttar pradesh,lucknow,lalbagh,True
+292,uttar pradesh,lucknow,talkatora district industries center,26.8396,80.9382,uttar pradesh,lucknow,talkatora district industries center,26.8396,80.9382,uttar pradesh,lucknow,talkatora district industries center,26.8396,80.9382,uttar pradesh,lucknow,talkatora district industries center,True
+293,uttar pradesh,meerut,ganga nagar,28.9997246,77.7593586,uttar pradesh,meerut,ganga nagar,28.9997,77.7594,uttar pradesh,meerut,ganga nagar,28.9997246,77.7593586,uttar pradesh,meerut,ganga nagar,True
+294,uttar pradesh,meerut,jai bhim nagar,28.956187,77.7604062,uttar pradesh,meerut,jai bhim nagar,28.9562,77.7604,uttar pradesh,meerut,jai bhim nagar,28.956187,77.7604062,uttar pradesh,meerut,jai bhim nagar,True
+295,uttar pradesh,meerut,pallavpuram phase 2,29.0630475,77.714386,uttar pradesh,meerut,pallavpuram phase 2,29.063,77.7144,uttar pradesh,meerut,pallavpuram phase 2,29.0630475,77.714386,uttar pradesh,meerut,pallavpuram phase 2,True
+296,uttar pradesh,moradabad,buddhi vihar,28.833908,78.739912,uttar pradesh,moradabad,buddhi vihar,28.8339,78.7399,uttar pradesh,moradabad,buddhi vihar,28.833908,78.739912,uttar pradesh,moradabad,buddhi vihar,True
+297,uttar pradesh,moradabad,eco herbal park,28.841597,78.696946,uttar pradesh,moradabad,eco herbal park,28.8416,78.6969,uttar pradesh,moradabad,eco herbal park,28.841597,78.696946,uttar pradesh,moradabad,eco herbal park,True
+298,uttar pradesh,moradabad,employment office,28.8852636,78.7388543,uttar pradesh,moradabad,employment office,28.8853,78.7389,uttar pradesh,moradabad,employment office,28.8852636,78.7388543,uttar pradesh,moradabad,employment office,True
+299,uttar pradesh,moradabad,jigar colony,28.854065,78.772358,uttar pradesh,moradabad,jigar colony,28.8541,78.7724,uttar pradesh,moradabad,jigar colony,28.854065,78.772358,uttar pradesh,moradabad,jigar colony,True
+300,uttar pradesh,moradabad,kashiram nagar,28.597058,78.895794,uttar pradesh,moradabad,kashiram nagar,28.5971,78.8958,uttar pradesh,moradabad,kashiram nagar,28.597058,78.895794,uttar pradesh,moradabad,kashiram nagar,True
+301,uttar pradesh,moradabad,transport nagar,28.6203198,78.8698208,uttar pradesh,moradabad,transport nagar,28.6203,78.8698,uttar pradesh,moradabad,transport nagar,28.6203198,78.8698208,uttar pradesh,moradabad,transport nagar,True
+302,uttar pradesh,muzaffarnagar,new mandi,29.468931,77.713257,uttar pradesh,muzaffarnagar,new mandi,29.4689,77.7133,uttar pradesh,muzaffarnagar,new mandi,29.468931,77.713257,uttar pradesh,muzaffarnagar,new mandi,True
+303,uttar pradesh,noida,sector-1,28.5902291,77.3124577,uttar pradesh,noida,sector-1,28.5902,77.3125,uttar pradesh,noida,sector-1,28.5902291,77.3124577,uttar pradesh,noida,sector-1,True
+304,uttar pradesh,,sector,28.5708,77.3261,uttar pradesh,nan,sector,28.5708,77.3261,uttar pradesh,,sector,28.5708,77.3261,uttar pradesh,nan,sector,True
+305,uttar pradesh,noida,sector-116,28.5648814,77.4001488,uttar pradesh,noida,sector-116,28.5649,77.4001,uttar pradesh,noida,sector-116,28.5648814,77.4001488,uttar pradesh,noida,sector-116,True
+306,uttar pradesh,prayagraj,jhunsi,25.4286753,81.9133031,uttar pradesh,prayagraj,jhunsi,25.4287,81.9133,uttar pradesh,prayagraj,jhunsi,25.4286753,81.9133031,uttar pradesh,prayagraj,jhunsi,True
+307,uttar pradesh,prayagraj,motilal nehru nit,25.4924552,81.8638651,uttar pradesh,prayagraj,motilal nehru nit,25.4925,81.8639,uttar pradesh,prayagraj,motilal nehru nit,25.4924552,81.8638651,uttar pradesh,prayagraj,motilal nehru nit,True
+308,uttar pradesh,prayagraj,nagar nigam,25.4490117,81.8271374,uttar pradesh,prayagraj,nagar nigam,25.449,81.8271,uttar pradesh,prayagraj,nagar nigam,25.4490117,81.8271374,uttar pradesh,prayagraj,nagar nigam,True
+309,uttar pradesh,raebareli,indira nagar,26.2115846,81.2474579,uttar pradesh,raebareli,indira nagar,26.2116,81.2475,,,,,,,,,False
+310,uttar pradesh,varanasi,ardhali bazar,25.3476752,82.9789703,uttar pradesh,varanasi,ardhali bazar,25.3477,82.979,uttar pradesh,varanasi,ardhali bazar,25.3476752,82.9789703,uttar pradesh,varanasi,ardhali bazar,True
+311,uttar pradesh,varanasi,bhelupur,25.3028749,82.9734357,uttar pradesh,varanasi,bhelupur,25.3029,82.9734,uttar pradesh,varanasi,bhelupur,25.3028749,82.9734357,uttar pradesh,varanasi,bhelupur,True
+312,uttar pradesh,varanasi,iesd banaras hindu university,25.269151,82.993099,uttar pradesh,varanasi,iesd banaras hindu university,25.2692,82.9931,uttar pradesh,varanasi,iesd banaras hindu university,25.269151,82.993099,uttar pradesh,varanasi,iesd banaras hindu university,True
+313,uttar pradesh,varanasi,maldahiya,25.3251266,82.9951071,uttar pradesh,varanasi,maldahiya,25.3251,82.9951,uttar pradesh,varanasi,maldahiya,25.3251266,82.9951071,uttar pradesh,varanasi,maldahiya,True
+314,uttar pradesh,vrindavan,omex eternity,27.5741,77.6541,uttar pradesh,vrindavan,omex eternity,27.5741,77.6541,uttar pradesh,vrindavan,omex eternity,27.5741,77.6541,uttar pradesh,vrindavan,omex eternity,True
+315,bihar,araria,kharahiya basti,25.790047,86.127324,bihar,araria,kharahiya basti,25.79,86.1273,bihar,araria,kharahiya basti,25.790047,86.127324,bihar,araria,kharahiya basti,True
+316,bihar,arrah,new dm office,25.557492,84.670114,bihar,arrah,new dm office,25.5575,84.6701,bihar,arrah,new dm office,25.557492,84.670114,bihar,arrah,new dm office,True
+317,bihar,aurangabad,gurdeo nagar,24.759107,84.360025,bihar,aurangabad,gurdeo nagar,24.7591,84.36,bihar,aurangabad,gurdeo nagar,24.759107,84.360025,bihar,aurangabad,gurdeo nagar,True
+318,bihar,begusarai,lohiyanagar,25.425456506632,86.143161190742,bihar,begusarai,lohiyanagar,25.4255,86.1432,bihar,begusarai,lohiyanagar,25.425456506632,86.143161190742,bihar,begusarai,lohiyanagar,True
+319,bihar,bettiah,kamalnath nagar,26.803594,84.508412,bihar,bettiah,kamalnath nagar,26.8036,84.5084,bihar,bettiah,kamalnath nagar,26.803594,84.508412,bihar,bettiah,kamalnath nagar,True
+320,bihar,bhagalpur,dm office kachari chowk,25.24446,86.97183,bihar,bhagalpur,dm office kachari chowk,25.2445,86.9718,bihar,bhagalpur,dm office kachari chowk,25.24446,86.97183,bihar,bhagalpur,dm office kachari chowk,True
+321,bihar,bhagalpur,mayaganj,25.2622728,87.006611,bihar,bhagalpur,mayaganj,25.2623,87.0066,bihar,bhagalpur,mayaganj,25.2622728,87.006611,bihar,bhagalpur,mayaganj,True
+322,bihar,bihar sharif,d m colony,25.20084,85.52389,bihar,bihar sharif,d m colony,25.2008,85.5239,bihar,bihar sharif,d m colony,25.20084,85.52389,bihar,bihar sharif,d m colony,True
+323,bihar,buxar,charitra van,25.5610018,83.980698,bihar,buxar,charitra van,25.561,83.9807,bihar,buxar,charitra van,25.5610018,83.980698,bihar,buxar,charitra van,True
+324,bihar,chhapra,darshan nagar,25.7868,84.725502,bihar,chhapra,darshan nagar,25.7868,84.7255,bihar,chhapra,darshan nagar,25.7868,84.725502,bihar,chhapra,darshan nagar,True
+325,bihar,,town hall,26.151461,85.893631,bihar,nan,town hall,26.1515,85.8936,bihar,,town hall,26.151461,85.893631,bihar,nan,town hall,True
+326,bihar,gaya,collectorate,24.7874215,84.9878318,bihar,gaya,collectorate,24.7874,84.9878,bihar,gaya,collectorate,24.7874215,84.9878318,bihar,gaya,collectorate,True
+327,bihar,gaya,kareemganj,25.643892,87.955898,bihar,gaya,kareemganj,25.6439,87.9559,bihar,gaya,kareemganj,25.643892,87.955898,bihar,gaya,kareemganj,True
+328,bihar,gaya,sfti kusdihra,24.7587197,84.9837166,bihar,gaya,sfti kusdihra,24.7587,84.9837,bihar,gaya,sfti kusdihra,24.7587197,84.9837166,bihar,gaya,sfti kusdihra,True
+329,bihar,hajipur,industrial area,25.6943204,85.2290885,bihar,hajipur,industrial area,25.6943,85.2291,bihar,hajipur,industrial area,25.6943204,85.2290885,bihar,hajipur,industrial area,True
+330,bihar,katihar,mirchaibari,25.577175,87.553799,bihar,katihar,mirchaibari,25.5772,87.5538,bihar,katihar,mirchaibari,25.577175,87.553799,bihar,katihar,mirchaibari,True
+331,bihar,kishanganj,sdm office khagra,26.090971,87.935888,bihar,kishanganj,sdm office khagra,26.091,87.9359,bihar,kishanganj,sdm office khagra,26.090971,87.935888,bihar,kishanganj,sdm office khagra,True
+332,bihar,manguraha,forest rest house,26.940298,84.407381,bihar,manguraha,forest rest house,26.9403,84.4074,bihar,manguraha,forest rest house,26.940298,84.407381,bihar,manguraha,forest rest house,True
+333,bihar,motihari,gandak colony,26.4535211,84.4522808,bihar,motihari,gandak colony,26.4535,84.4523,bihar,motihari,gandak colony,26.4535211,84.4522808,bihar,motihari,gandak colony,True
+334,bihar,munger,town hall,25.3767,86.4714,bihar,munger,town hall,25.3767,86.4714,bihar,munger,town hall,25.3767,86.4714,bihar,munger,town hall,True
+335,bihar,muzaffarpur,buddha colony,26.139844,85.366205,bihar,muzaffarpur,buddha colony,26.1398,85.3662,bihar,muzaffarpur,buddha colony,26.139844,85.366205,bihar,muzaffarpur,buddha colony,True
+336,bihar,muzaffarpur,mit-daudpur kothi,26.096895,85.016288,bihar,muzaffarpur,mit-daudpur kothi,26.0969,85.0163,bihar,muzaffarpur,mit-daudpur kothi,26.096895,85.016288,bihar,muzaffarpur,mit-daudpur kothi,True
+337,bihar,muzaffarpur,muzaffarpur collectorate,26.1167628,85.4050741,bihar,muzaffarpur,muzaffarpur collectorate,26.1168,85.4051,bihar,muzaffarpur,muzaffarpur collectorate,26.1167628,85.4050741,bihar,muzaffarpur,muzaffarpur collectorate,True
+338,bihar,patna,govt. high school shikarpur,24.857663,84.348732,bihar,patna,govt. high school shikarpur,24.8577,84.3487,bihar,patna,govt. high school shikarpur,24.857663,84.348732,bihar,patna,govt. high school shikarpur,True
+339,bihar,patna,igsc planetarium complex,25.6112236,85.1306922,bihar,patna,igsc planetarium complex,25.6112,85.1307,bihar,patna,igsc planetarium complex,25.6112236,85.1306922,bihar,patna,igsc planetarium complex,True
+340,bihar,patna,muradpur,25.6213045,85.1451547,bihar,patna,muradpur,25.6213,85.1452,bihar,patna,muradpur,25.6213045,85.1451547,bihar,patna,muradpur,True
+341,bihar,patna,rajbansi nagar,25.6066335,85.1014347,bihar,patna,rajbansi nagar,25.6066,85.1014,bihar,patna,rajbansi nagar,25.6066335,85.1014347,bihar,patna,rajbansi nagar,True
+342,bihar,patna,samanpura,25.6149261,85.0727883,bihar,patna,samanpura,25.6149,85.0728,bihar,patna,samanpura,25.6149261,85.0727883,bihar,patna,samanpura,True
+343,bihar,purnia,mariam nagar,25.802428,87.599523,bihar,purnia,mariam nagar,25.8024,87.5995,bihar,purnia,mariam nagar,25.802428,87.599523,bihar,purnia,mariam nagar,True
+344,bihar,rajgir,dangi tola,25.0298235,85.4155116,bihar,rajgir,dangi tola,25.0298,85.4155,bihar,rajgir,dangi tola,25.0298235,85.4155116,bihar,rajgir,dangi tola,True
+345,bihar,saharsa,police line,25.898553,86.588489,bihar,saharsa,police line,25.8986,86.5885,bihar,saharsa,police line,25.898553,86.588489,bihar,saharsa,police line,True
+346,bihar,samastipur,dm office kasipur,25.852213,85.776594,bihar,samastipur,dm office kasipur,25.8522,85.7766,bihar,samastipur,dm office kasipur,25.852213,85.776594,bihar,samastipur,dm office kasipur,True
+347,bihar,sasaram,dada peer,24.9547524,84.017584,bihar,sasaram,dada peer,24.9548,84.0176,bihar,sasaram,dada peer,24.9547524,84.017584,bihar,sasaram,dada peer,True
+348,bihar,siwan,chitragupta nagar,26.2395868,84.3740583,bihar,siwan,chitragupta nagar,26.2396,84.3741,bihar,siwan,chitragupta nagar,26.2395868,84.3740583,bihar,siwan,chitragupta nagar,True
+349,jharkhand,dhanbad,kalakusuma,23.7940427,86.4261706,jharkhand,dhanbad,kalakusuma,23.794,86.4262,,,,,,,,,False
+350,jharkhand,dhanbad,sardar patel nagar,23.804134,86.43717,jharkhand,dhanbad,sardar patel nagar,23.8041,86.4372,jharkhand,dhanbad,sardar patel nagar,23.804134,86.43717,jharkhand,dhanbad,sardar patel nagar,True
+351,jharkhand,jorapokhar,tata stadium,22.590596,85.459024,jharkhand,jorapokhar,tata stadium,22.5906,85.459,jharkhand,jorapokhar,tata stadium,22.590596,85.459024,jharkhand,jorapokhar,tata stadium,True
+352,jharkhand,pathardih,mohalbani ghat,22.9042962,86.373655,jharkhand,pathardih,mohalbani ghat,22.9043,86.3737,,,,,,,,,False
+353,odisha,angul,hakimapada,20.010161,85.78342,odisha,angul,hakimapada,20.0102,85.7834,odisha,angul,hakimapada,20.010161,85.78342,odisha,angul,hakimapada,True
+354,odisha,balasore,kalidaspur,21.512928,86.90798,odisha,balasore,kalidaspur,21.5129,86.908,odisha,balasore,kalidaspur,21.512928,86.90798,odisha,balasore,kalidaspur,True
+355,odisha,barbil,forest office,20.8271,84.3148,odisha,barbil,forest office,20.8271,84.3148,odisha,barbil,forest office,20.8271,84.3148,odisha,barbil,forest office,True
+356,odisha,baripada,meher colony,21.9463514,86.7371747,odisha,baripada,meher colony,21.9464,86.7372,odisha,baripada,meher colony,21.9463514,86.7371747,odisha,baripada,meher colony,True
+357,odisha,bhubaneswar,lingraj mandir,20.349446,85.838957,odisha,bhubaneswar,lingraj mandir,20.3494,85.839,odisha,bhubaneswar,lingraj mandir,20.349446,85.838957,odisha,bhubaneswar,lingraj mandir,True
+358,odisha,bhubaneswar,patia,20.3604502,85.8247661,odisha,bhubaneswar,patia,20.3605,85.8248,odisha,bhubaneswar,patia,20.3604502,85.8247661,odisha,bhubaneswar,patia,True
+359,odisha,bileipada,tata township,21.874392,84.993052,odisha,bileipada,tata township,21.8744,84.9931,odisha,bileipada,tata township,21.874392,84.993052,odisha,bileipada,tata township,True
+360,odisha,brajrajnagar,gm office,21.81667,83.91667,odisha,brajrajnagar,gm office,21.8167,83.9167,odisha,brajrajnagar,gm office,21.81667,83.91667,odisha,brajrajnagar,gm office,True
+361,odisha,byasanagar,ferro chrome colony,20.95569,86.12643,odisha,byasanagar,ferro chrome colony,20.9557,86.1264,odisha,byasanagar,ferro chrome colony,20.95569,86.12643,odisha,byasanagar,ferro chrome colony,True
+362,odisha,cuttack,cda area,20.4807077,85.8261453,odisha,cuttack,cda area,20.4807,85.8261,odisha,cuttack,cda area,20.4807077,85.8261453,odisha,cuttack,cda area,True
+363,odisha,keonjhar,jagamohanpur,21.43663,85.3296,odisha,keonjhar,jagamohanpur,21.4366,85.3296,odisha,keonjhar,jagamohanpur,21.43663,85.3296,odisha,keonjhar,jagamohanpur,True
+364,odisha,nayagarh,dabuna,20.1269003,85.1046984,odisha,nayagarh,dabuna,20.1269,85.1047,odisha,nayagarh,dabuna,20.1269003,85.1046984,odisha,nayagarh,dabuna,True
+365,odisha,rairangpur,divisional forest office,19.8032869,85.8414045,odisha,rairangpur,divisional forest office,19.8033,85.8414,odisha,rairangpur,divisional forest office,19.8032869,85.8414045,odisha,rairangpur,divisional forest office,True
+366,odisha,rourkela,fertilizer township,22.22496,84.86414,odisha,rourkela,fertilizer township,22.225,84.8641,odisha,rourkela,fertilizer township,22.22496,84.86414,odisha,rourkela,fertilizer township,True
+367,odisha,rourkela,raghunathpali,21.826592,84.15213,odisha,rourkela,raghunathpali,21.8266,84.1521,odisha,rourkela,raghunathpali,21.826592,84.15213,odisha,rourkela,raghunathpali,True
+368,odisha,rourkela,sector-2,22.2456522,84.8788303,odisha,rourkela,sector-2,22.2457,84.8788,odisha,rourkela,sector-2,22.2456522,84.8788303,odisha,rourkela,sector-2,True
+369,odisha,suakati,omc colony,21.233967,85.830665,odisha,suakati,omc colony,21.234,85.8307,odisha,suakati,omc colony,21.233967,85.830665,odisha,suakati,omc colony,True
+370,odisha,talcher,talcher coalfields,20.9457,85.211403,odisha,talcher,talcher coalfields,20.9457,85.2114,odisha,talcher,talcher coalfields,20.9457,85.211403,odisha,talcher,talcher coalfields,True
+371,odisha,tensa,barsua iron ore mines,21.8702278,85.1705094,odisha,tensa,barsua iron ore mines,21.8702,85.1705,odisha,tensa,barsua iron ore mines,21.8702278,85.1705094,odisha,tensa,barsua iron ore mines,True
+372,west bengal,asansol,asansol court area,23.688089,86.948346,west bengal,asansol,asansol court area,23.6881,86.9483,west bengal,asansol,asansol court area,23.688089,86.948346,west bengal,asansol,asansol court area,True
+373,west bengal,asansol,evelyn lodge,23.6930343,86.9531088,west bengal,asansol,evelyn lodge,23.693,86.9531,west bengal,asansol,evelyn lodge,23.6930343,86.9531088,west bengal,asansol,evelyn lodge,True
+373,west bengal,asansol,evelyn lodge,23.6930343,86.9531088,west bengal,asansol,evelyn lodge,23.693,86.9531,west bengal,asansol,mahabir colliery,23.6930343,86.9531088,west bengal,asansol,mahabir colliery,True
+374,west bengal,asansol,mahabir colliery,23.6930343,86.9531088,west bengal,asansol,mahabir colliery,23.693,86.9531,west bengal,asansol,evelyn lodge,23.6930343,86.9531088,west bengal,asansol,evelyn lodge,True
+374,west bengal,asansol,mahabir colliery,23.6930343,86.9531088,west bengal,asansol,mahabir colliery,23.693,86.9531,west bengal,asansol,mahabir colliery,23.6930343,86.9531088,west bengal,asansol,mahabir colliery,True
+375,west bengal,asansol,trivenidevi bhalotia college,23.6168258,87.1176853,west bengal,asansol,trivenidevi bhalotia college,23.6168,87.1177,west bengal,asansol,trivenidevi bhalotia college,23.6168258,87.1176853,west bengal,asansol,trivenidevi bhalotia college,True
+376,west bengal,barrackpore,svspa campus,22.76602,88.36336,west bengal,barrackpore,svspa campus,22.766,88.3634,west bengal,barrackpore,svspa campus,22.76602,88.36336,west bengal,barrackpore,svspa campus,True
+377,west bengal,durgapur,mahishkapur road b-zone,23.51583,87.30801,west bengal,durgapur,mahishkapur road b-zone,23.5158,87.308,west bengal,durgapur,mahishkapur road b-zone,23.51583,87.30801,west bengal,durgapur,mahishkapur road b-zone,True
+378,west bengal,durgapur,pcbl residential complex,23.5069039,87.3518768,west bengal,durgapur,pcbl residential complex,23.5069,87.3519,west bengal,durgapur,pcbl residential complex,23.5069039,87.3518768,west bengal,durgapur,pcbl residential complex,True
+379,west bengal,durgapur,womens college city center,23.532041,87.29649,west bengal,durgapur,womens college city center,23.532,87.2965,west bengal,durgapur,womens college city center,23.532041,87.29649,west bengal,durgapur,womens college city center,True
+380,west bengal,haldia,priyambada housing estate,22.484047,88.374896,west bengal,haldia,priyambada housing estate,22.484,88.3749,west bengal,haldia,priyambada housing estate,22.484047,88.374896,west bengal,haldia,priyambada housing estate,True
+381,west bengal,howrah,belur math,22.6323298,88.3564507,west bengal,howrah,belur math,22.6323,88.3565,west bengal,howrah,belur math,22.6323298,88.3564507,west bengal,howrah,belur math,True
+382,west bengal,howrah,botanical garden,22.5529137,88.3006821,west bengal,howrah,botanical garden,22.5529,88.3007,west bengal,howrah,botanical garden,22.5529137,88.3006821,west bengal,howrah,botanical garden,True
+383,west bengal,howrah,dasnagar,22.5972626,88.3048776,west bengal,howrah,dasnagar,22.5973,88.3049,west bengal,howrah,dasnagar,22.5972626,88.3048776,west bengal,howrah,dasnagar,True
+384,west bengal,howrah,ghusuri,22.6109414,88.3537632,west bengal,howrah,ghusuri,22.6109,88.3538,west bengal,howrah,ghusuri,22.6109414,88.3537632,west bengal,howrah,ghusuri,True
+385,west bengal,howrah,padmapukur,22.5682566,88.3057431,west bengal,howrah,padmapukur,22.5683,88.3057,west bengal,howrah,padmapukur,22.5682566,88.3057431,west bengal,howrah,padmapukur,True
+386,west bengal,kolkata,ballygunge,22.5280337,88.3659084,west bengal,kolkata,ballygunge,22.528,88.3659,west bengal,kolkata,ballygunge,22.5280337,88.3659084,west bengal,kolkata,ballygunge,True
+387,west bengal,kolkata,bidhannagar,22.5917378,88.3909399,west bengal,kolkata,bidhannagar,22.5917,88.3909,west bengal,kolkata,bidhannagar,22.5917378,88.3909399,west bengal,kolkata,bidhannagar,True
+388,west bengal,kolkata,fort william,22.5544966,88.3380132,west bengal,kolkata,fort william,22.5545,88.338,west bengal,kolkata,fort william,22.5544966,88.3380132,west bengal,kolkata,fort william,True
+389,west bengal,kolkata,jadavpur,22.495499,88.3709006,west bengal,kolkata,jadavpur,22.4955,88.3709,west bengal,kolkata,jadavpur,22.495499,88.3709006,west bengal,kolkata,jadavpur,True
+390,west bengal,kolkata,rabindra bharati university,22.6269661,88.3804981,west bengal,kolkata,rabindra bharati university,22.627,88.3805,west bengal,kolkata,rabindra bharati university,22.6269661,88.3804981,west bengal,kolkata,rabindra bharati university,True
+391,west bengal,kolkata,rabindra sarobar,22.5122563,88.3635738,west bengal,kolkata,rabindra sarobar,22.5123,88.3636,west bengal,kolkata,rabindra sarobar,22.5122563,88.3635738,west bengal,kolkata,rabindra sarobar,True
+392,west bengal,kolkata,victoria,22.5497838,88.3391136,west bengal,kolkata,victoria,22.5498,88.3391,west bengal,kolkata,victoria,22.5497838,88.3391136,west bengal,kolkata,victoria,True
+393,west bengal,siliguri,ward-32 bapupara,26.7007067,88.4306629,west bengal,siliguri,ward-32 bapupara,26.7007,88.4307,west bengal,siliguri,ward-32 bapupara,26.7007067,88.4306629,west bengal,siliguri,ward-32 bapupara,True
+394,chhattisgarh,bhilai,32bungalows,21.20919,81.4285,chhattisgarh,bhilai,32bungalows,21.2092,81.4285,chhattisgarh,bhilai,32bungalows,21.20919,81.4285,chhattisgarh,bhilai,32bungalows,True
+395,chhattisgarh,bhilai,civic center,21.1814338,81.3438153,chhattisgarh,bhilai,civic center,21.1814,81.3438,chhattisgarh,bhilai,civic center,21.1814338,81.3438153,chhattisgarh,bhilai,civic center,True
+396,chhattisgarh,bhilai,hathkhoj,21.2375267,81.4066542,chhattisgarh,bhilai,hathkhoj,21.2375,81.4067,chhattisgarh,bhilai,hathkhoj,21.2375267,81.4066542,chhattisgarh,bhilai,hathkhoj,True
+397,chhattisgarh,bilaspur,mangala,22.0920206,82.1271466,chhattisgarh,bilaspur,mangala,22.092,82.1271,chhattisgarh,bilaspur,mangala,22.0920206,82.1271466,chhattisgarh,bilaspur,mangala,True
+398,chhattisgarh,chhal,nawapara secl colony,22.5450007,82.1265479,chhattisgarh,chhal,nawapara secl colony,22.545,82.1265,chhattisgarh,chhal,nawapara secl colony,22.5450007,82.1265479,chhattisgarh,chhal,nawapara secl colony,True
+399,chhattisgarh,korba,rampur,22.374284,82.747178,chhattisgarh,korba,rampur,22.3743,82.7472,chhattisgarh,korba,rampur,22.374284,82.747178,chhattisgarh,korba,rampur,True
+400,chhattisgarh,kunjemura,op jindal school,21.931078,83.356565,chhattisgarh,kunjemura,op jindal school,21.9311,83.3566,chhattisgarh,kunjemura,op jindal school,21.931078,83.356565,chhattisgarh,kunjemura,op jindal school,True
+401,chhattisgarh,milupara,govt. higher secondary school,23.691495,83.664572,chhattisgarh,milupara,govt. higher secondary school,23.6915,83.6646,chhattisgarh,milupara,govt. higher secondary school,23.691495,83.664572,chhattisgarh,milupara,govt. higher secondary school,True
+402,chhattisgarh,raipur,aiims,21.256146,81.5788694,chhattisgarh,raipur,aiims,21.2561,81.5789,chhattisgarh,raipur,aiims,21.256146,81.5788694,chhattisgarh,raipur,aiims,True
+403,chhattisgarh,raipur,bhatagaon new isbt,21.216344,81.622261,chhattisgarh,raipur,bhatagaon new isbt,21.2163,81.6223,chhattisgarh,raipur,bhatagaon new isbt,21.216344,81.622261,chhattisgarh,raipur,bhatagaon new isbt,True
+404,chhattisgarh,raipur,krishak nagar,21.232247,81.689974,chhattisgarh,raipur,krishak nagar,21.2322,81.69,chhattisgarh,raipur,krishak nagar,21.232247,81.689974,chhattisgarh,raipur,krishak nagar,True
+405,chhattisgarh,raipur,siltara phase-ii,21.372545,81.655772,chhattisgarh,raipur,siltara phase-ii,21.3725,81.6558,chhattisgarh,raipur,siltara phase-ii,21.372545,81.655772,chhattisgarh,raipur,siltara phase-ii,True
+406,chhattisgarh,tumidih,op jindal industrial park,21.7904,82.880782,chhattisgarh,tumidih,op jindal industrial park,21.7904,82.8808,chhattisgarh,tumidih,op jindal industrial park,21.7904,82.880782,chhattisgarh,tumidih,op jindal industrial park,True
+407,madhya pradesh,bhopal,idgah hills,23.2656639,77.385696,madhya pradesh,bhopal,idgah hills,23.2657,77.3857,madhya pradesh,bhopal,idgah hills,23.2656639,77.385696,madhya pradesh,bhopal,idgah hills,True
+408,madhya pradesh,bhopal,paryavaran parisar,23.2109,77.4261,madhya pradesh,bhopal,paryavaran parisar,23.2109,77.4261,madhya pradesh,bhopal,paryavaran parisar,23.2109,77.4261,madhya pradesh,bhopal,paryavaran parisar,True
+409,madhya pradesh,bhopal,t t nagar,23.2286993,77.4002881,madhya pradesh,bhopal,t t nagar,23.2287,77.4003,madhya pradesh,bhopal,t t nagar,23.2286993,77.4002881,madhya pradesh,bhopal,t t nagar,True
+410,madhya pradesh,damoh,shrivastav colony,22.067597,78.947548,madhya pradesh,damoh,shrivastav colony,22.0676,78.9475,madhya pradesh,damoh,shrivastav colony,22.067597,78.947548,madhya pradesh,damoh,shrivastav colony,True
+411,madhya pradesh,dewas,bhopal chauraha,24.98128,80.79901,madhya pradesh,dewas,bhopal chauraha,24.9813,80.799,madhya pradesh,dewas,bhopal chauraha,24.98128,80.79901,madhya pradesh,dewas,bhopal chauraha,True
+412,madhya pradesh,gwalior,city center,26.196973,78.146784,madhya pradesh,gwalior,city center,26.197,78.1468,madhya pradesh,gwalior,city center,26.196973,78.146784,madhya pradesh,gwalior,city center,True
+413,madhya pradesh,gwalior,deen dayal nagar,23.3190332,75.0219102,madhya pradesh,gwalior,deen dayal nagar,23.319,75.0219,madhya pradesh,gwalior,deen dayal nagar,23.3190332,75.0219102,madhya pradesh,gwalior,deen dayal nagar,True
+414,madhya pradesh,gwalior,maharaj bada,26.1990553,78.1469123,madhya pradesh,gwalior,maharaj bada,26.1991,78.1469,madhya pradesh,gwalior,maharaj bada,26.1990553,78.1469123,madhya pradesh,gwalior,maharaj bada,True
+415,madhya pradesh,gwalior,phool bagh,26.211446,78.169079,madhya pradesh,gwalior,phool bagh,26.2114,78.1691,madhya pradesh,gwalior,phool bagh,26.211446,78.169079,madhya pradesh,gwalior,phool bagh,True
+416,madhya pradesh,indore,airport area,22.7269918,75.8024932,madhya pradesh,indore,airport area,22.727,75.8025,madhya pradesh,indore,airport area,22.7269918,75.8024932,madhya pradesh,indore,airport area,True
+417,madhya pradesh,indore,chhoti gwaltoli,22.715768,75.871998,madhya pradesh,indore,chhoti gwaltoli,22.7158,75.872,madhya pradesh,indore,chhoti gwaltoli,22.715768,75.871998,madhya pradesh,indore,chhoti gwaltoli,True
+418,madhya pradesh,indore,maguda nagar,22.7186729,75.8557106,madhya pradesh,indore,maguda nagar,22.7187,75.8557,madhya pradesh,indore,maguda nagar,22.7186729,75.8557106,madhya pradesh,indore,maguda nagar,True
+419,madhya pradesh,indore,regional park,22.6770019,75.8561342,madhya pradesh,indore,regional park,22.677,75.8561,madhya pradesh,indore,regional park,22.6770019,75.8561342,madhya pradesh,indore,regional park,True
+420,madhya pradesh,indore,residency area,22.7060524,75.8858455,madhya pradesh,indore,residency area,22.7061,75.8858,madhya pradesh,indore,residency area,22.7060524,75.8858455,madhya pradesh,indore,residency area,True
+421,madhya pradesh,indore,vijay nagar scheme-78,22.765008,75.8882613,madhya pradesh,indore,vijay nagar scheme-78,22.765,75.8883,madhya pradesh,indore,vijay nagar scheme-78,22.765008,75.8882613,madhya pradesh,indore,vijay nagar scheme-78,True
+422,madhya pradesh,jabalpur,govindh bhavan colony,23.163018,79.96145,madhya pradesh,jabalpur,govindh bhavan colony,23.163,79.9614,madhya pradesh,jabalpur,govindh bhavan colony,23.163018,79.96145,madhya pradesh,jabalpur,govindh bhavan colony,True
+423,madhya pradesh,jabalpur,gupteshwar,23.1454979,79.9140725,madhya pradesh,jabalpur,gupteshwar,23.1455,79.9141,madhya pradesh,jabalpur,gupteshwar,23.1454979,79.9140725,madhya pradesh,jabalpur,gupteshwar,True
+424,madhya pradesh,jabalpur,marhatal,23.1664612,79.9337903,madhya pradesh,jabalpur,marhatal,23.1665,79.9338,madhya pradesh,jabalpur,marhatal,23.1664612,79.9337903,madhya pradesh,jabalpur,marhatal,True
+425,madhya pradesh,jabalpur,suhagi,23.2218168,79.9588284,madhya pradesh,jabalpur,suhagi,23.2218,79.9588,madhya pradesh,jabalpur,suhagi,23.2218168,79.9588284,madhya pradesh,jabalpur,suhagi,True
+426,madhya pradesh,katni,gole bazar,23.835881,80.397447,madhya pradesh,katni,gole bazar,23.8359,80.3974,madhya pradesh,katni,gole bazar,23.835881,80.397447,madhya pradesh,katni,gole bazar,True
+427,madhya pradesh,maihar,sahilara,24.2461982,80.7277537,madhya pradesh,maihar,sahilara,24.2462,80.7278,madhya pradesh,maihar,sahilara,24.2461982,80.7277537,madhya pradesh,maihar,sahilara,True
+428,madhya pradesh,mandideep,sector-d industrial area,23.0870411,77.534313,madhya pradesh,mandideep,sector-d industrial area,23.087,77.5343,madhya pradesh,mandideep,sector-d industrial area,23.0870411,77.534313,madhya pradesh,mandideep,sector-d industrial area,True
+429,madhya pradesh,pithampur,sector-2 industrial area,22.625821,75.675258,madhya pradesh,pithampur,sector-2 industrial area,22.6258,75.6753,madhya pradesh,pithampur,sector-2 industrial area,22.625821,75.675258,madhya pradesh,pithampur,sector-2 industrial area,True
+430,madhya pradesh,ratlam,shasthri nagar,23.3311642,75.0403803,madhya pradesh,ratlam,shasthri nagar,23.3312,75.0404,madhya pradesh,ratlam,shasthri nagar,23.3311642,75.0403803,madhya pradesh,ratlam,shasthri nagar,True
+431,madhya pradesh,sagar,civil lines,23.8408661,78.7621655,madhya pradesh,sagar,civil lines,23.8409,78.7622,madhya pradesh,sagar,civil lines,23.8408661,78.7621655,madhya pradesh,sagar,civil lines,True
+432,madhya pradesh,sagar,deen dayal nagar,23.8651819,78.8061131,madhya pradesh,sagar,deen dayal nagar,23.8652,78.8061,madhya pradesh,sagar,deen dayal nagar,23.8651819,78.8061131,madhya pradesh,sagar,deen dayal nagar,True
+433,madhya pradesh,satna,bandhavgar colony,24.579107,80.853655,madhya pradesh,satna,bandhavgar colony,24.5791,80.8537,madhya pradesh,satna,bandhavgar colony,24.579107,80.853655,madhya pradesh,satna,bandhavgar colony,True
+434,madhya pradesh,singrauli,suryakiran bhawan ncl,24.2035894,82.6666085,madhya pradesh,singrauli,suryakiran bhawan ncl,24.2036,82.6666,madhya pradesh,singrauli,suryakiran bhawan ncl,24.2035894,82.6666085,madhya pradesh,singrauli,suryakiran bhawan ncl,True
+435,madhya pradesh,ujjain,mahakaleshwar temple,23.1817124,75.7703821,madhya pradesh,ujjain,mahakaleshwar temple,23.1817,75.7704,madhya pradesh,ujjain,mahakaleshwar temple,23.1817124,75.7703821,madhya pradesh,ujjain,mahakaleshwar temple,True
+436,madhya pradesh,ujjain,mahashweta nagar,23.1612489,75.7982194,madhya pradesh,ujjain,mahashweta nagar,23.1612,75.7982,,,,,,,,,False
+437,assam,byrnihat,central academy for sfs,26.35438953636,92.827594295302,assam,byrnihat,central academy for sfs,26.3544,92.8276,assam,byrnihat,central academy for sfs,26.35438953636,92.827594295302,assam,byrnihat,central academy for sfs,True
+438,assam,guwahati,iitg,26.1924788,91.6946357,assam,guwahati,iitg,26.1925,91.6946,assam,guwahati,iitg,26.1924788,91.6946357,assam,guwahati,iitg,True
+439,assam,guwahati,lgbi airport,26.10609,91.58594,assam,guwahati,lgbi airport,26.1061,91.5859,assam,guwahati,lgbi airport,26.10609,91.58594,assam,guwahati,lgbi airport,True
+440,assam,guwahati,pan bazaar,26.1776264,91.7416195,assam,guwahati,pan bazaar,26.1776,91.7416,assam,guwahati,pan bazaar,26.1776264,91.7416195,assam,guwahati,pan bazaar,True
+441,assam,guwahati,railway colony,26.1808827,91.7824864,assam,guwahati,railway colony,26.1809,91.7825,assam,guwahati,railway colony,26.1808827,91.7824864,assam,guwahati,railway colony,True
+442,assam,nagaon,christianpatty,26.3510707,92.6878774,assam,nagaon,christianpatty,26.3511,92.6879,assam,nagaon,christianpatty,26.3510707,92.6878774,assam,nagaon,christianpatty,True
+443,assam,nalbari,bata chowk,26.4473895,91.4403905,assam,nalbari,bata chowk,26.4474,91.4404,assam,nalbari,bata chowk,26.4473895,91.4403905,assam,nalbari,bata chowk,True
+444,assam,silchar,tarapur,24.830302,92.7875689,assam,silchar,tarapur,24.8303,92.7876,assam,silchar,tarapur,24.830302,92.7875689,assam,silchar,tarapur,True
+445,assam,sivasagar,girls college,26.987957,94.633561,assam,sivasagar,girls college,26.988,94.6336,assam,sivasagar,girls college,26.987957,94.633561,assam,sivasagar,girls college,True
+446,arunachal pradesh,naharlagun,naharlagun,27.1308555,93.709712,arunachal pradesh,naharlagun,naharlagun,27.1309,93.7097,arunachal pradesh,naharlagun,naharlagun,27.1308555,93.709712,arunachal pradesh,naharlagun,naharlagun,True
+447,meghalaya,shillong,jn stadium,25.5762291,91.8828636,meghalaya,shillong,jn stadium,25.5762,91.8829,meghalaya,shillong,jn stadium,25.5762291,91.8828636,meghalaya,shillong,jn stadium,True
+448,meghalaya,shillong,lumpyngngad,25.276826,91.476747,meghalaya,shillong,lumpyngngad,25.2768,91.4767,meghalaya,shillong,lumpyngngad,25.276826,91.476747,meghalaya,shillong,lumpyngngad,True
+449,manipur,imphal,dm college of science,24.8245693,93.9422721,manipur,imphal,dm college of science,24.8246,93.9423,manipur,imphal,dm college of science,24.8245693,93.9422721,manipur,imphal,dm college of science,True
+450,manipur,imphal,manipur university,24.7545772,93.9278882,manipur,imphal,manipur university,24.7546,93.9279,manipur,imphal,manipur university,24.7545772,93.9278882,manipur,imphal,manipur university,True
+451,mizoram,aizawl,sikulpuikawn,23.7188024,92.7170989,mizoram,aizawl,sikulpuikawn,23.7188,92.7171,mizoram,aizawl,sikulpuikawn,23.7188024,92.7170989,mizoram,aizawl,sikulpuikawn,True
+452,nagaland,kohima,pwd junction,25.6627464,94.1029804,nagaland,kohima,pwd junction,25.6627,94.103,nagaland,kohima,pwd junction,25.6627464,94.1029804,nagaland,kohima,pwd junction,True
+453,tripura,agartala,bardowali,23.8148452,91.2680827,tripura,agartala,bardowali,23.8148,91.2681,tripura,agartala,bardowali,23.8148452,91.2680827,tripura,agartala,bardowali,True
+454,tripura,agartala,kunjaban,23.8638223,91.2854433,tripura,agartala,kunjaban,23.8638,91.2854,tripura,agartala,kunjaban,23.8638223,91.2854433,tripura,agartala,kunjaban,True
+455,sikkim,gangtok,zero point gici,27.3299327,88.612996,sikkim,gangtok,zero point gici,27.3299,88.613,sikkim,gangtok,zero point gici,27.3299327,88.612996,sikkim,gangtok,zero point gici,True
+456,telangana,hyderabad,bollaram industrial area,17.542321,78.346806,telangana,hyderabad,bollaram industrial area,17.5423,78.3468,telangana,hyderabad,bollaram industrial area,17.542321,78.346806,telangana,hyderabad,bollaram industrial area,True
+457,telangana,hyderabad,central university,17.4669527,78.3300979,telangana,hyderabad,central university,17.467,78.3301,telangana,hyderabad,central university,17.4669527,78.3300979,telangana,hyderabad,central university,True
+458,telangana,hyderabad,ecil kapra,17.4840495,78.5490472,telangana,hyderabad,ecil kapra,17.484,78.549,telangana,hyderabad,ecil kapra,17.4840495,78.5490472,telangana,hyderabad,ecil kapra,True
+459,telangana,hyderabad,icrisat patancheru,17.496315,78.2677697,telangana,hyderabad,icrisat patancheru,17.4963,78.2678,telangana,hyderabad,icrisat patancheru,17.496315,78.2677697,telangana,hyderabad,icrisat patancheru,True
+460,telangana,hyderabad,ida pashamylaram,17.466734,78.441942,telangana,hyderabad,ida pashamylaram,17.4667,78.4419,telangana,hyderabad,ida pashamylaram,17.466734,78.441942,telangana,hyderabad,ida pashamylaram,True
+461,telangana,hyderabad,iith kandi,17.3617194,78.4751689,telangana,hyderabad,iith kandi,17.3617,78.4752,telangana,hyderabad,iith kandi,17.3617194,78.4751689,telangana,hyderabad,iith kandi,True
+462,telangana,hyderabad,kokapet,17.4042541,78.3305213,telangana,hyderabad,kokapet,17.4043,78.3305,telangana,hyderabad,kokapet,17.4042541,78.3305213,telangana,hyderabad,kokapet,True
+463,telangana,hyderabad,kompally municipal office,17.544628,78.488867,telangana,hyderabad,kompally municipal office,17.5446,78.4889,telangana,hyderabad,kompally municipal office,17.544628,78.488867,telangana,hyderabad,kompally municipal office,True
+464,telangana,hyderabad,nacharam tsiic iala,17.436185,78.557655,telangana,hyderabad,nacharam tsiic iala,17.4362,78.5577,telangana,hyderabad,nacharam tsiic iala,17.436185,78.557655,telangana,hyderabad,nacharam tsiic iala,True
+465,telangana,hyderabad,new malakpet,17.3689384,78.5159378,telangana,hyderabad,new malakpet,17.3689,78.5159,telangana,hyderabad,new malakpet,17.3689384,78.5159378,telangana,hyderabad,new malakpet,True
+466,telangana,hyderabad,ramachandrapuram,17.5086345,78.3018685,telangana,hyderabad,ramachandrapuram,17.5086,78.3019,telangana,hyderabad,ramachandrapuram,17.5086345,78.3018685,telangana,hyderabad,ramachandrapuram,True
+467,telangana,hyderabad,sanathnagar,17.4569654,78.4434781,telangana,hyderabad,sanathnagar,17.457,78.4435,telangana,hyderabad,sanathnagar,17.4569654,78.4434781,telangana,hyderabad,sanathnagar,True
+468,telangana,hyderabad,zoo park,17.356903,78.4514929,telangana,hyderabad,zoo park,17.3569,78.4515,telangana,hyderabad,zoo park,17.356903,78.4514929,telangana,hyderabad,zoo park,True
+469,andhra pradesh,amaravati,secretariat,16.5147847,80.5144026,andhra pradesh,amaravati,secretariat,16.5148,80.5144,andhra pradesh,amaravati,secretariat,16.5147847,80.5144026,andhra pradesh,amaravati,secretariat,True
+470,andhra pradesh,anantapur,gulzarpet,14.676565,77.5965798,andhra pradesh,anantapur,gulzarpet,14.6766,77.5966,andhra pradesh,anantapur,gulzarpet,14.676565,77.5965798,andhra pradesh,anantapur,gulzarpet,True
+471,andhra pradesh,eluru,district court,16.7122479,81.0932564,andhra pradesh,eluru,district court,16.7122,81.0933,andhra pradesh,eluru,district court,16.7122479,81.0932564,andhra pradesh,eluru,district court,True
+472,andhra pradesh,guntur,rajendra nagar north,15.1618988,77.3910783,andhra pradesh,guntur,rajendra nagar north,15.1619,77.3911,,,,,,,,,False
+473,andhra pradesh,kadapa,yerramukkapalli,14.455783,78.8201424,andhra pradesh,kadapa,yerramukkapalli,14.4558,78.8201,andhra pradesh,kadapa,yerramukkapalli,14.455783,78.8201424,andhra pradesh,kadapa,yerramukkapalli,True
+474,andhra pradesh,machilipatnam,srinivas nagar colony,16.1911999,81.1348418,andhra pradesh,machilipatnam,srinivas nagar colony,16.1912,81.1348,andhra pradesh,machilipatnam,srinivas nagar colony,16.1911999,81.1348418,andhra pradesh,machilipatnam,srinivas nagar colony,True
+475,andhra pradesh,rajamahendravaram,anand kala kshetram,17.00517,81.77784,andhra pradesh,rajamahendravaram,anand kala kshetram,17.0052,81.7778,andhra pradesh,rajamahendravaram,anand kala kshetram,17.00517,81.77784,andhra pradesh,rajamahendravaram,anand kala kshetram,True
+476,andhra pradesh,tirumala,toll gate,13.6471252,79.4020073,andhra pradesh,tirumala,toll gate,13.6471,79.402,andhra pradesh,tirumala,toll gate,13.6471252,79.4020073,andhra pradesh,tirumala,toll gate,True
+477,andhra pradesh,tirupati,vaikuntapuram,13.615365442422,79.412795096364,andhra pradesh,tirupati,vaikuntapuram,13.6154,79.4128,andhra pradesh,tirupati,vaikuntapuram,13.615365442422,79.412795096364,andhra pradesh,tirupati,vaikuntapuram,True
+478,andhra pradesh,vijayawada,hb colony,16.5345173,80.5961395,andhra pradesh,vijayawada,hb colony,16.5345,80.5961,andhra pradesh,vijayawada,hb colony,16.5345173,80.5961395,andhra pradesh,vijayawada,hb colony,True
+479,andhra pradesh,vijayawada,kanuru,16.5165559,80.6929214,andhra pradesh,vijayawada,kanuru,16.5166,80.6929,andhra pradesh,vijayawada,kanuru,16.5165559,80.6929214,andhra pradesh,vijayawada,kanuru,True
+480,andhra pradesh,vijayawada,rajiv gandhi park,16.5091443,80.6122988,andhra pradesh,vijayawada,rajiv gandhi park,16.5091,80.6123,andhra pradesh,vijayawada,rajiv gandhi park,16.5091443,80.6122988,andhra pradesh,vijayawada,rajiv gandhi park,True
+481,andhra pradesh,vijayawada,rajiv nagar,16.553381,80.6566852,andhra pradesh,vijayawada,rajiv nagar,16.5534,80.6567,andhra pradesh,vijayawada,rajiv nagar,16.553381,80.6566852,andhra pradesh,vijayawada,rajiv nagar,True
+482,andhra pradesh,visakhapatnam,gvm corporation,17.678486995757,83.221889050205,andhra pradesh,visakhapatnam,gvm corporation,17.6785,83.2219,andhra pradesh,visakhapatnam,gvm corporation,17.678486995757,83.221889050205,andhra pradesh,visakhapatnam,gvm corporation,True
+483,tamil nadu,puducherry,jawahar nagar,11.9303722,79.8029532,tamil nadu,puducherry,jawahar nagar,11.9304,79.803,puducheery,puducherry,jawahar nagar,11.9303722,79.8029532,puducheery,puducherry,jawahar nagar,True
+484,tamil nadu,ariyalur,keelapalur,10.9275657,79.0596968,tamil nadu,ariyalur,keelapalur,10.9276,79.0597,tamil nadu,ariyalur,keelapalur,10.9275657,79.0596968,tamil nadu,ariyalur,keelapalur,True
+485,tamil nadu,chengalpattu,crescent university,12.8748935,80.0848035,tamil nadu,chengalpattu,crescent university,12.8749,80.0848,tamil nadu,chengalpattu,crescent university,12.8748935,80.0848035,tamil nadu,chengalpattu,crescent university,True
+486,tamil nadu,chennai,alandur bus depot,12.9998317,80.1948335,tamil nadu,chennai,alandur bus depot,12.9998,80.1948,tamil nadu,chennai,alandur bus depot,12.9998317,80.1948335,tamil nadu,chennai,alandur bus depot,True
+487,tamil nadu,chennai,arumbakkam,13.074371,80.2081312,tamil nadu,chennai,arumbakkam,13.0744,80.2081,tamil nadu,chennai,arumbakkam,13.074371,80.2081312,tamil nadu,chennai,arumbakkam,True
+488,tamil nadu,chennai,gandhi nagar ennore,13.177933,80.3101367,tamil nadu,chennai,gandhi nagar ennore,13.1779,80.3101,tamil nadu,chennai,gandhi nagar ennore,13.177933,80.3101367,tamil nadu,chennai,gandhi nagar ennore,True
+489,tamil nadu,chennai,kodungaiyur,13.1308188,80.2561816,tamil nadu,chennai,kodungaiyur,13.1308,80.2562,tamil nadu,chennai,kodungaiyur,13.1308188,80.2561816,tamil nadu,chennai,kodungaiyur,True
+490,tamil nadu,chennai,manali,13.1810602,80.2694192,tamil nadu,chennai,manali,13.1811,80.2694,tamil nadu,chennai,manali,13.1810602,80.2694192,tamil nadu,chennai,manali,True
+491,tamil nadu,chennai,manali village,13.142797105546,80.249279271927,tamil nadu,chennai,manali village,13.1428,80.2493,tamil nadu,chennai,manali village,13.142797105546,80.249279271927,tamil nadu,chennai,manali village,True
+492,tamil nadu,chennai,perungudi,12.9710239,80.2418051,tamil nadu,chennai,perungudi,12.971,80.2418,tamil nadu,chennai,perungudi,12.9710239,80.2418051,tamil nadu,chennai,perungudi,True
+493,tamil nadu,chennai,royapuram,13.1042898,80.2936125,tamil nadu,chennai,royapuram,13.1043,80.2936,tamil nadu,chennai,royapuram,13.1042898,80.2936125,tamil nadu,chennai,royapuram,True
+494,tamil nadu,chennai,velachery res. area,12.9768126,80.2214882,tamil nadu,chennai,velachery res. area,12.9768,80.2215,tamil nadu,chennai,velachery res. area,12.9768126,80.2214882,tamil nadu,chennai,velachery res. area,True
+495,tamil nadu,coimbatore,psg college of arts and science,11.0326883,77.0345773,tamil nadu,coimbatore,psg college of arts and science,11.0327,77.0346,tamil nadu,coimbatore,psg college of arts and science,11.0326883,77.0345773,tamil nadu,coimbatore,psg college of arts and science,True
+496,tamil nadu,coimbatore,sidco kurichi,10.953222,76.970042,tamil nadu,coimbatore,sidco kurichi,10.9532,76.97,tamil nadu,coimbatore,sidco kurichi,10.953222,76.970042,tamil nadu,coimbatore,sidco kurichi,True
+497,tamil nadu,cuddalore,kudikadu,11.378441,79.513794,tamil nadu,cuddalore,kudikadu,11.3784,79.5138,tamil nadu,cuddalore,kudikadu,11.378441,79.513794,tamil nadu,cuddalore,kudikadu,True
+498,tamil nadu,cuddalore,semmandalam,11.7648044,79.7498635,tamil nadu,cuddalore,semmandalam,11.7648,79.7499,tamil nadu,cuddalore,semmandalam,11.7648044,79.7498635,tamil nadu,cuddalore,semmandalam,True
+499,tamil nadu,dindigul,mendonsa colony,10.357209,77.982172,tamil nadu,dindigul,mendonsa colony,10.3572,77.9822,tamil nadu,dindigul,mendonsa colony,10.357209,77.982172,tamil nadu,dindigul,mendonsa colony,True
+500,tamil nadu,gummidipoondi,anthoni pillai nagar,13.4093351,80.1314134,tamil nadu,gummidipoondi,anthoni pillai nagar,13.4093,80.1314,tamil nadu,gummidipoondi,anthoni pillai nagar,13.4093351,80.1314134,tamil nadu,gummidipoondi,anthoni pillai nagar,True
+501,tamil nadu,hosur,sipcot phase-1,12.7267343,77.8748966,tamil nadu,hosur,sipcot phase-1,12.7267,77.8749,tamil nadu,hosur,sipcot phase-1,12.7267343,77.8748966,tamil nadu,hosur,sipcot phase-1,True
+502,tamil nadu,kanchipuram,kilambi,12.860025,79.64938,tamil nadu,kanchipuram,kilambi,12.86,79.6494,tamil nadu,kanchipuram,kilambi,12.860025,79.64938,tamil nadu,kanchipuram,kilambi,True
+503,tamil nadu,karur,kamadenu nagar,10.969972,78.079121,tamil nadu,karur,kamadenu nagar,10.97,78.0791,tamil nadu,karur,kamadenu nagar,10.969972,78.079121,tamil nadu,karur,kamadenu nagar,True
+504,tamil nadu,madurai,uchapatti,9.8650348,78.0091616,tamil nadu,madurai,uchapatti,9.865,78.0092,tamil nadu,madurai,uchapatti,9.8650348,78.0091616,tamil nadu,madurai,uchapatti,True
+505,tamil nadu,nagapattinam,velippalayam,10.776885,79.839241,tamil nadu,nagapattinam,velippalayam,10.7769,79.8392,tamil nadu,nagapattinam,velippalayam,10.776885,79.839241,tamil nadu,nagapattinam,velippalayam,True
+506,tamil nadu,namakkal,ponnusamy nagar,13.1215585,80.2407154,tamil nadu,namakkal,ponnusamy nagar,13.1216,80.2407,tamil nadu,namakkal,ponnusamy nagar,13.1215585,80.2407154,tamil nadu,namakkal,ponnusamy nagar,True
+507,tamil nadu,ooty,bombay castel,11.1118776,76.9299992,tamil nadu,ooty,bombay castel,11.1119,76.93,tamil nadu,ooty,bombay castel,11.1118776,76.9299992,tamil nadu,ooty,bombay castel,True
+508,tamil nadu,palkalaiperur,bharathidasan university,10.675308,78.7419805,tamil nadu,palkalaiperur,bharathidasan university,10.6753,78.742,tamil nadu,palkalaiperur,bharathidasan university,10.675308,78.7419805,tamil nadu,palkalaiperur,bharathidasan university,True
+509,tamil nadu,perundurai,sipcot industrial park,13.014848775424,80.007557077509,tamil nadu,perundurai,sipcot industrial park,13.0148,80.0076,tamil nadu,perundurai,sipcot industrial park,13.014848775424,80.007557077509,tamil nadu,perundurai,sipcot industrial park,True
+510,tamil nadu,pudukottai,sipcot nathampannai,10.406748,78.791161,tamil nadu,pudukottai,sipcot nathampannai,10.4067,78.7912,tamil nadu,pudukottai,sipcot nathampannai,10.406748,78.791161,tamil nadu,pudukottai,sipcot nathampannai,True
+511,tamil nadu,ramanathapuram,chalai bazaar,9.369778,78.834028,tamil nadu,ramanathapuram,chalai bazaar,9.3698,78.834,tamil nadu,ramanathapuram,chalai bazaar,9.369778,78.834028,tamil nadu,ramanathapuram,chalai bazaar,True
+512,tamil nadu,ranipet,voc nagar sipcot,12.967445,79.288695,tamil nadu,ranipet,voc nagar sipcot,12.9674,79.2887,tamil nadu,ranipet,voc nagar sipcot,12.967445,79.288695,tamil nadu,ranipet,voc nagar sipcot,True
+513,tamil nadu,salem,sona college of technology,11.6777737,78.1242606,tamil nadu,salem,sona college of technology,11.6778,78.1243,tamil nadu,salem,sona college of technology,11.6777737,78.1242606,tamil nadu,salem,sona college of technology,True
+514,tamil nadu,thanjavur,parisutham nagar,10.7654751,79.1373719,tamil nadu,thanjavur,parisutham nagar,10.7655,79.1374,tamil nadu,thanjavur,parisutham nagar,10.7654751,79.1373719,tamil nadu,thanjavur,parisutham nagar,True
+515,tamil nadu,thoothukudi,meelavittan,8.8160557,78.1004637,tamil nadu,thoothukudi,meelavittan,8.8161,78.1005,tamil nadu,thoothukudi,meelavittan,8.8160557,78.1004637,tamil nadu,thoothukudi,meelavittan,True
+516,tamil nadu,tiruchirappalli,st joseph college,10.825991,78.693348,tamil nadu,tiruchirappalli,st joseph college,10.826,78.6933,tamil nadu,tiruchirappalli,st joseph college,10.825991,78.693348,tamil nadu,tiruchirappalli,st joseph college,True
+517,tamil nadu,tirunelveli,municipal corporation office,8.7277894,77.6966091,tamil nadu,tirunelveli,municipal corporation office,8.7278,77.6966,tamil nadu,tirunelveli,municipal corporation office,8.7277894,77.6966091,tamil nadu,tirunelveli,municipal corporation office,True
+518,tamil nadu,tirupur,kumaran college,11.105209,77.343736,tamil nadu,tirupur,kumaran college,11.1052,77.3437,tamil nadu,tirupur,kumaran college,11.105209,77.343736,tamil nadu,tirupur,kumaran college,True
+519,tamil nadu,vellore,vasanthapuram,12.844278,78.768111,tamil nadu,vellore,vasanthapuram,12.8443,78.7681,tamil nadu,vellore,vasanthapuram,12.844278,78.768111,tamil nadu,vellore,vasanthapuram,True
+520,tamil nadu,virudhunagar,collectorate office,9.556175,77.947131,tamil nadu,virudhunagar,collectorate office,9.5562,77.9471,tamil nadu,virudhunagar,collectorate office,9.556175,77.947131,tamil nadu,virudhunagar,collectorate office,True
+521,karnataka,bagalkot,vidayagiri,16.179701,75.654165,karnataka,bagalkot,vidayagiri,16.1797,75.6542,karnataka,bagalkot,vidayagiri,16.179701,75.654165,karnataka,bagalkot,vidayagiri,True
+522,karnataka,belgaum,ramteerth nagar,15.8852297,74.5424187,karnataka,belgaum,ramteerth nagar,15.8852,74.5424,karnataka,belgaum,ramteerth nagar,15.8852297,74.5424187,karnataka,belgaum,ramteerth nagar,True
+523,karnataka,bengaluru,bapuji nagar,12.9556699,77.5402492,karnataka,bengaluru,bapuji nagar,12.9557,77.5402,karnataka,bengaluru,bapuji nagar,12.9556699,77.5402492,karnataka,bengaluru,bapuji nagar,True
+524,karnataka,bengaluru,btm layout,12.9140008,77.6102821,karnataka,bengaluru,btm layout,12.914,77.6103,karnataka,bengaluru,btm layout,12.9140008,77.6102821,karnataka,bengaluru,btm layout,True
+525,karnataka,bengaluru,bwssb kadabesanahalli,12.92738,77.6781875,karnataka,bengaluru,bwssb kadabesanahalli,12.9274,77.6782,karnataka,bengaluru,bwssb kadabesanahalli,12.92738,77.6781875,karnataka,bengaluru,bwssb kadabesanahalli,True
+526,karnataka,bengaluru,city railway station,12.9775068,77.5707681,karnataka,bengaluru,city railway station,12.9775,77.5708,karnataka,bengaluru,city railway station,12.9775068,77.5707681,karnataka,bengaluru,city railway station,True
+527,karnataka,bengaluru,hebbal,13.0382184,77.5919,karnataka,bengaluru,hebbal,13.0382,77.5919,karnataka,bengaluru,hebbal,13.0382184,77.5919,karnataka,bengaluru,hebbal,True
+528,karnataka,bengaluru,hombegowda nagar,12.9301311,77.6012981,karnataka,bengaluru,hombegowda nagar,12.9301,77.6013,karnataka,bengaluru,hombegowda nagar,12.9301311,77.6012981,karnataka,bengaluru,hombegowda nagar,True
+529,karnataka,bengaluru,jayanagar 5th block,12.9196037,77.583381,karnataka,bengaluru,jayanagar 5th block,12.9196,77.5834,karnataka,bengaluru,jayanagar 5th block,12.9196037,77.583381,karnataka,bengaluru,jayanagar 5th block,True
+530,karnataka,bengaluru,jigani,12.7756195,77.6324661,karnataka,bengaluru,jigani,12.7756,77.6325,karnataka,bengaluru,jigani,12.7756195,77.6324661,karnataka,bengaluru,jigani,True
+531,karnataka,bengaluru,kasturi nagar,13.0015277,77.6512362,karnataka,bengaluru,kasturi nagar,13.0015,77.6512,karnataka,bengaluru,kasturi nagar,13.0015277,77.6512362,karnataka,bengaluru,kasturi nagar,True
+532,karnataka,bengaluru,peenya,13.0329814,77.5331801,karnataka,bengaluru,peenya,13.033,77.5332,karnataka,bengaluru,peenya,13.0329814,77.5331801,karnataka,bengaluru,peenya,True
+533,karnataka,bengaluru,rvce-mailasandra,12.9232191,77.5006464,karnataka,bengaluru,rvce-mailasandra,12.9232,77.5006,karnataka,bengaluru,rvce-mailasandra,12.9232191,77.5006464,karnataka,bengaluru,rvce-mailasandra,True
+534,karnataka,bengaluru,sanegurava halli,12.939863015404,77.616129032157,karnataka,bengaluru,sanegurava halli,12.9399,77.6161,karnataka,bengaluru,sanegurava halli,12.939863015404,77.616129032157,karnataka,bengaluru,sanegurava halli,True
+535,karnataka,bengaluru,shivapura peenya,13.0306557,77.5053604,karnataka,bengaluru,shivapura peenya,13.0307,77.5054,karnataka,bengaluru,shivapura peenya,13.0306557,77.5053604,karnataka,bengaluru,shivapura peenya,True
+536,karnataka,bengaluru,silk board,12.9168164,77.6223685,karnataka,bengaluru,silk board,12.9168,77.6224,karnataka,bengaluru,silk board,12.9168164,77.6223685,karnataka,bengaluru,silk board,True
+537,karnataka,bidar,naubad,17.932637,77.4741107,karnataka,bidar,naubad,17.9326,77.4741,karnataka,bidar,naubad,17.932637,77.4741107,karnataka,bidar,naubad,True
+538,karnataka,chamarajanagar,urban,12.0696,76.7472,karnataka,chamarajanagar,urban,12.0696,76.7472,karnataka,chamarajanagar,urban,12.0696,76.7472,karnataka,chamarajanagar,urban,True
+539,karnataka,chikkaballapur,chikkaballapur rural,13.4244064,77.7456388,karnataka,chikkaballapur,chikkaballapur rural,13.4244,77.7456,karnataka,chikkaballapur,chikkaballapur rural,13.4244064,77.7456388,karnataka,chikkaballapur,chikkaballapur rural,True
+540,karnataka,chikkamagaluru,kalyana nagara,13.332170114542,75.773574065312,karnataka,chikkamagaluru,kalyana nagara,13.3322,75.7736,karnataka,chikkamagaluru,kalyana nagara,13.332170114542,75.773574065312,karnataka,chikkamagaluru,kalyana nagara,True
+541,karnataka,davanagere,devaraj urs badavane,14.4789559,75.907175,karnataka,davanagere,devaraj urs badavane,14.479,75.9072,karnataka,davanagere,devaraj urs badavane,14.4789559,75.907175,karnataka,davanagere,devaraj urs badavane,True
+542,karnataka,dharwad,kalabhavan,15.461631,75.005261,karnataka,dharwad,kalabhavan,15.4616,75.0053,karnataka,dharwad,kalabhavan,15.461631,75.005261,karnataka,dharwad,kalabhavan,True
+543,karnataka,gadag,panchal nagar,13.0848,75.22153,karnataka,gadag,panchal nagar,13.0848,75.2215,karnataka,gadag,panchal nagar,13.0848,75.22153,karnataka,gadag,panchal nagar,True
+544,karnataka,hassan,b.katihalli,13.0163698,76.1301176,karnataka,hassan,b.katihalli,13.0164,76.1301,karnataka,hassan,b.katihalli,13.0163698,76.1301176,karnataka,hassan,b.katihalli,True
+545,karnataka,haveri,ashwini nagar,14.7947988,75.4112028,karnataka,haveri,ashwini nagar,14.7948,75.4112,karnataka,haveri,ashwini nagar,14.7947988,75.4112028,karnataka,haveri,ashwini nagar,True
+546,karnataka,hubballi,deshpande nagar,15.3597632,75.1362948,karnataka,hubballi,deshpande nagar,15.3598,75.1363,karnataka,hubballi,deshpande nagar,15.3597632,75.1362948,karnataka,hubballi,deshpande nagar,True
+547,karnataka,hubballi,lingaraj nagar,15.3709682,75.1150695,karnataka,hubballi,lingaraj nagar,15.371,75.1151,karnataka,hubballi,lingaraj nagar,15.3709682,75.1150695,karnataka,hubballi,lingaraj nagar,True
+548,karnataka,kalaburagi,lal bahadur shastri nagar,17.318149,76.819159,karnataka,kalaburagi,lal bahadur shastri nagar,17.3181,76.8192,karnataka,kalaburagi,lal bahadur shastri nagar,17.318149,76.819159,karnataka,kalaburagi,lal bahadur shastri nagar,True
+549,karnataka,kalaburgi,mahatma basaveswar colony,17.3378938,76.8531495,karnataka,kalaburgi,mahatma basaveswar colony,17.3379,76.8531,karnataka,kalaburgi,mahatma basaveswar colony,17.3378938,76.8531495,karnataka,kalaburgi,mahatma basaveswar colony,True
+550,karnataka,karwar,khb colony,12.9942465,77.6363877,karnataka,karwar,khb colony,12.9942,77.6364,karnataka,karwar,khb colony,12.9942465,77.6363877,karnataka,karwar,khb colony,True
+551,karnataka,kolar,tamaka ind. area,13.1277079,78.1589617,karnataka,kolar,tamaka ind. area,13.1277,78.159,karnataka,kolar,tamaka ind. area,13.1277079,78.1589617,karnataka,kolar,tamaka ind. area,True
+552,karnataka,koppal,diwator nagar,15.41546,76.53679,karnataka,koppal,diwator nagar,15.4155,76.5368,karnataka,koppal,diwator nagar,15.41546,76.53679,karnataka,koppal,diwator nagar,True
+553,karnataka,madikeri,stuart hill,12.4325,75.751602,karnataka,madikeri,stuart hill,12.4325,75.7516,karnataka,madikeri,stuart hill,12.4325,75.751602,karnataka,madikeri,stuart hill,True
+554,karnataka,mangalore,kadri,12.8897288,74.8501424,karnataka,mangalore,kadri,12.8897,74.8501,karnataka,mangalore,kadri,12.8897288,74.8501424,karnataka,mangalore,kadri,True
+555,karnataka,mysuru,hebbal 1st stage,12.3493272,76.6183714,karnataka,mysuru,hebbal 1st stage,12.3493,76.6184,karnataka,mysuru,hebbal 1st stage,12.3493272,76.6183714,karnataka,mysuru,hebbal 1st stage,True
+556,karnataka,raichur,haji colony,16.20546,77.35567,karnataka,raichur,haji colony,16.2055,77.3557,karnataka,raichur,haji colony,16.20546,77.35567,karnataka,raichur,haji colony,True
+557,karnataka,ramanagara,vijay nagar,12.732335356384,77.285122116038,karnataka,ramanagara,vijay nagar,12.7323,77.2851,karnataka,ramanagara,vijay nagar,12.732335356384,77.285122116038,karnataka,ramanagara,vijay nagar,True
+558,karnataka,tumakuru,thimmalapura,13.3907774,77.1040131,karnataka,tumakuru,thimmalapura,13.3908,77.104,karnataka,tumakuru,thimmalapura,13.3907774,77.1040131,karnataka,tumakuru,thimmalapura,True
+559,karnataka,shivamogga,vinoba nagara,13.9529585,75.5471404,karnataka,shivamogga,vinoba nagara,13.953,75.5471,karnataka,shivamogga,vinoba nagara,13.9529585,75.5471404,karnataka,shivamogga,vinoba nagara,True
+560,karnataka,udupi,brahmagiri,13.3412188,74.7407976,karnataka,udupi,brahmagiri,13.3412,74.7408,karnataka,udupi,brahmagiri,13.3412188,74.7407976,karnataka,udupi,brahmagiri,True
+561,karnataka,vijayapura,ibrahimpur,16.8034264,75.7199513,karnataka,vijayapura,ibrahimpur,16.8034,75.72,karnataka,vijayapura,ibrahimpur,16.8034264,75.7199513,karnataka,vijayapura,ibrahimpur,True
+562,karnataka,yadgir,collector office,16.751434,77.136361,karnataka,yadgir,collector office,16.7514,77.1364,karnataka,yadgir,collector office,16.751434,77.136361,karnataka,yadgir,collector office,True
+563,kerala,eloor,udyogamandal,10.0672964,76.3091207,kerala,eloor,udyogamandal,10.0673,76.3091,kerala,eloor,udyogamandal,10.0672964,76.3091207,kerala,eloor,udyogamandal,True
+564,kerala,ernakulam,kacheripady,9.9859094,76.2834722,kerala,ernakulam,kacheripady,9.9859,76.2835,,,,,,,,,False
+565,kerala,kannur,thavakkara,11.8679682,75.3707521,kerala,kannur,thavakkara,11.868,75.3708,kerala,kannur,thavakkara,11.8679682,75.3707521,kerala,kannur,thavakkara,True
+566,kerala,kochi,vyttila,9.9636706,76.3181282,kerala,kochi,vyttila,9.9637,76.3181,kerala,kochi,vyttila,9.9636706,76.3181282,kerala,kochi,vyttila,True
+567,kerala,kollam,polayathode,8.8792577,76.6072414,kerala,kollam,polayathode,8.8793,76.6072,kerala,kollam,polayathode,8.8792577,76.6072414,kerala,kollam,polayathode,True
+568,kerala,kozhikode,palayam,11.248138,75.7846487,kerala,kozhikode,palayam,11.2481,75.7846,kerala,kozhikode,palayam,11.248138,75.7846487,kerala,kozhikode,palayam,True
+569,kerala,thiruvananthapuram,kariavattom,8.5615139,76.8828347,kerala,thiruvananthapuram,kariavattom,8.5615,76.8828,kerala,thiruvananthapuram,kariavattom,8.5615139,76.8828347,kerala,thiruvananthapuram,kariavattom,True
+570,kerala,thiruvananthapuram,plammoodu,8.512992,76.9460779,kerala,thiruvananthapuram,plammoodu,8.513,76.9461,kerala,thiruvananthapuram,plammoodu,8.512992,76.9460779,kerala,thiruvananthapuram,plammoodu,True
+571,kerala,thrissur,corporation ground,10.5445159,76.2212073,kerala,thrissur,corporation ground,10.5445,76.2212,kerala,thrissur,corporation ground,10.5445159,76.2212073,kerala,thrissur,corporation ground,True
+572,puducheery,puducherry,jawahar nagar,11.9303722,79.8029532,puducheery,puducherry,jawahar nagar,11.9304,79.803,puducheery,puducherry,jawahar nagar,11.9303722,79.8029532,puducheery,puducherry,jawahar nagar,True
+573,andaman and nicobar,sri vijaya puram,police line,11.6531807,92.7350371,andaman and nicobar,sri vijaya puram,police line,11.6532,92.735,andaman and nicobar,sri vijaya puram,police line,11.6531807,92.7350371,andaman and nicobar,sri vijaya puram,police line,True

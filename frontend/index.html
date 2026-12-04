@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Surface AQI Estimation - India</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: Calibri, Arial, sans-serif; margin: 40px; color: #000; background: #fff; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  p.sub { margin-top: 0; color: #444; }
+  label { font-weight: bold; margin-right: 6px; }
+  select, input, button { font-size: 16px; padding: 6px; margin-right: 16px; }
+  button { cursor: pointer; }
+  table { border-collapse: collapse; margin-top: 24px; min-width: 700px; }
+  th, td { border: 1px solid #000; padding: 8px 12px; text-align: left; }
+  #msg { margin-top: 16px; font-weight: bold; }
+  #note { margin-top: 24px; font-size: 14px; color: #444; max-width: 800px; }
+</style>
+</head>
+<body>
+<h1>Surface AQI Estimation over India</h1>
+<p class="sub">Pick a station and a date. Every value shows its source and confidence.</p>
+
+<div>
+  <label for="station">Station</label><select id="station"></select>
+  <label for="date">Date</label><input type="date" id="date">
+  <button id="go">Show values</button>
+</div>
+
+<div id="msg"></div>
+
+<table id="tbl" style="display:none">
+  <thead>
+    <tr><th>Target</th><th>Value</th><th>Source</th><th>Confidence</th><th>Typical error</th><th>Note</th></tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+<div id="note">Source tells how the value was produced: a measured value, a model estimate, a nearby-station estimate or a regional typical level. Typical error is the usual error of that estimate in the same unit as the value.</div>
+
+<script>
+const API = "http://127.0.0.1:8000";   // keep the backend running
+
+const msg = document.getElementById("msg");
+const stationSel = document.getElementById("station");
+const dateInput = document.getElementById("date");
+const tbl = document.getElementById("tbl");
+const tbody = tbl.querySelector("tbody");
+
+async function getJSON(url) {
+  const r = await fetch(url);
+  if (!r.ok) {
+    let text = "";
+    try { text = (await r.json()).detail || ""; } catch (e) {}
+    throw new Error(text || ("Request failed: " + r.status));
+  }
+  return r.json();
+}
+
+function cell(tr, text) {
+  const td = document.createElement("td");
+  td.textContent = text === null || text === undefined ? "" : text;
+  tr.appendChild(td);
+}
+
+async function init() {
+  try {
+    const dates = await getJSON(API + "/dates");
+    if (dates.first_date) dateInput.min = dates.first_date;
+    if (dates.last_date) dateInput.max = dates.last_date;
+    dateInput.value = "2026-11-10";
+
+    const stations = await getJSON(API + "/stations");
+    stations.forEach(s => {
+      const o = document.createElement("option");
+      o.value = s.station_id;
+      o.textContent = (s.station_name || "Station") + " (" + s.station_id + ")";
+      stationSel.appendChild(o);
+    });
+    msg.textContent = stations.length + " stations loaded. Dates available: " + dates.first_date + " to " + dates.last_date + ".";
+  } catch (e) {
+    msg.textContent = "Cannot reach the backend. Start it first, then refresh this page. (" + e.message + ")";
+  }
+}
+
+async function show() {
+  tbody.innerHTML = "";
+  tbl.style.display = "none";
+  if (!stationSel.value || !dateInput.value) { msg.textContent = "Choose a station and a date."; return; }
+  msg.textContent = "Loading...";
+  try {
+    const rows = await getJSON(API + "/prediction?station_id=" + encodeURIComponent(stationSel.value) +
+                               "&obs_date=" + encodeURIComponent(dateInput.value));
+    rows.forEach(r => {
+      const tr = document.createElement("tr");
+      cell(tr, r.target);
+      cell(tr, r.value === null ? "" : Number(r.value).toFixed(1));
+      cell(tr, r.source);
+      cell(tr, r.confidence);
+      cell(tr, r.typical_rmse === null ? "" : Number(r.typical_rmse).toFixed(1));
+      cell(tr, r.note);
+      tbody.appendChild(tr);
+    });
+    tbl.style.display = "table";
+    msg.textContent = stationSel.options[stationSel.selectedIndex].textContent + " - " + dateInput.value;
+  } catch (e) {
+    msg.textContent = e.message;
+  }
+}
+
+document.getElementById("go").addEventListener("click", show);
+init();
+</script>
+</body>
+</html>

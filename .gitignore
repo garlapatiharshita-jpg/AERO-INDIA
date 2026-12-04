@@ -1,0 +1,52 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Node.js
+node_modules/
+dist/
+build/
+.vite/
+
+# Private configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Private keys
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Windows and system files
+Thumbs.db
+.DS_Store
+
+# QGIS temporary backup files
+*.qgz~
+*.qgs~
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Duplicate dataset excluded from GitHub
+Satellite_Data/Copy of FINAL_ML_SATELLITE_CPCB_DATASET_2025.csv
+
+# Local VS Code settings
+.vscode/
+
+# Empty placeholder files excluded from GitHub
+/Dashboard/app.py
+/HCHO_Hotspots.csv
+/Dashboard/data/Final_Surface_AQI_Estimates_Dec2025.csv
+/frontend/src/App.jsx

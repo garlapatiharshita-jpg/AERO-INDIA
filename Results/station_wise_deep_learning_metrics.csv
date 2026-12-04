@@ -1,0 +1,2 @@
+Model,Evaluation,Features,Target,Training_Stations,Validation_Stations,Testing_Stations,Testing_Records,MAE,RMSE,R2
+Feedforward Neural Network,Station-wise split,"HCHO, NO2",Estimated_AQI,191,48,60,1445,18.63117027282715,21.862892854889424,0.6009891629219055

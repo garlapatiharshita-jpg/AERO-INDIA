@@ -1,0 +1,2 @@
+Model,Features,Target,Training_Records,Testing_Records,MAE,RMSE,R2
+Feedforward Neural Network,"HCHO, NO2",Estimated_AQI,5743,1436,20.368270874023438,23.323458225856672,0.5477808117866516
